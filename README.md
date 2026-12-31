@@ -341,43 +341,43 @@
 <table>
 <tr>
 <td width="33%" align="center" valign="middle">
-<sub><b>📜 ISTQB</b></sub><br>
+<picture><img src="https://img.shields.io/badge/%F0%9F%93%9C_ISTQB-3EA2F8?style=flat-square" alt="ISTQB"></picture><br>
 <sub>International Software Testing Qualifications Board</sub>
 </td>
 <td width="33%" align="center" valign="middle">
-<sub><b>📜 SQA Crash Course</b></sub><br>
+<picture><img src="https://img.shields.io/badge/%F0%9F%93%9C_SQA_Crash_Course-3EA2F8?style=flat-square" alt="SQA Crash Course"></picture><br>
 <sub>Ostad</sub>
 </td>
 <td width="33%" align="center" valign="middle">
-<sub><b>📜 SQA: Introduction &amp; Prospects</b></sub><br>
+<picture><img src="https://img.shields.io/badge/%F0%9F%93%9C_SQA%3A_Introduction_%26_Prospects-3EA2F8?style=flat-square" alt="SQA: Introduction &amp; Prospects"></picture><br>
 <sub>Ostad</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" align="center" valign="middle">
-<sub><b>📜 CSE Fundamental</b></sub><br>
+<picture><img src="https://img.shields.io/badge/%F0%9F%93%9C_CSE_Fundamental-3EA2F8?style=flat-square" alt="CSE Fundamental"></picture><br>
 <sub>Phitron</sub>
 </td>
 <td width="33%" align="center" valign="middle">
-<sub><b>📜 Introduction to Data Science</b></sub><br>
+<picture><img src="https://img.shields.io/badge/%F0%9F%93%9C_Introduction_to_Data_Science-3EA2F8?style=flat-square" alt="Introduction to Data Science"></picture><br>
 <sub>Cognitive Class</sub>
 </td>
 <td width="33%" align="center" valign="middle">
-<sub><b>📜 Python for Data Science</b></sub><br>
+<picture><img src="https://img.shields.io/badge/%F0%9F%93%9C_Python_for_Data_Science-3EA2F8?style=flat-square" alt="Python for Data Science"></picture><br>
 <sub>Cognitive Class</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" align="center" valign="middle">
-<sub><b>📜 Thinking in Object Oriented Programming</b></sub><br>
+<picture><img src="https://img.shields.io/badge/%F0%9F%93%9C_Thinking_in_Object_Oriented_Programming-3EA2F8?style=flat-square" alt="Thinking in Object Oriented Programming"></picture><br>
 <sub>Goedu</sub>
 </td>
 <td width="33%" align="center" valign="middle">
-<sub><b>📜 C Programming Language</b></sub><br>
+<picture><img src="https://img.shields.io/badge/%F0%9F%93%9C_C_Programming_Language-3EA2F8?style=flat-square" alt="C Programming Language"></picture><br>
 <sub>IKHWAN Institute</sub>
 </td>
 <td width="33%" align="center" valign="middle">
-<sub><b>📜 Communication Skill</b></sub><br>
+<picture><img src="https://img.shields.io/badge/%F0%9F%93%9C_Communication_Skill-3EA2F8?style=flat-square" alt="Communication Skill"></picture><br>
 <sub>10 Minute School</sub>
 </td>
 </tr>
@@ -392,16 +392,16 @@
 <table>
 <tr>
 <td width="33%" align="center" valign="middle">
-<b>🗣️ Bangla</b><br>
-<picture><img src="https://img.shields.io/badge/Native-1F2737?style=for-the-badge" alt="Native"></picture>
+<b>🗣️ Bangla</b><br><br>
+<picture><img src="level-native.svg" width="260" alt="Native"></picture>
 </td>
 <td width="33%" align="center" valign="middle">
-<b>🗣️ English</b><br>
-<picture><img src="https://img.shields.io/badge/Professional_working_proficiency-1F2737?style=for-the-badge" alt="Professional working proficiency"></picture>
+<b>🗣️ English</b><br><br>
+<picture><img src="level-professional.svg" width="260" alt="Professional working proficiency"></picture>
 </td>
 <td width="33%" align="center" valign="middle">
-<b>🗣️ Hindi</b><br>
-<picture><img src="https://img.shields.io/badge/Professional_working_proficiency-1F2737?style=for-the-badge" alt="Professional working proficiency"></picture>
+<b>🗣️ Hindi</b><br><br>
+<picture><img src="level-professional.svg" width="260" alt="Professional working proficiency"></picture>
 </td>
 </tr>
 </table>
@@ -411,17 +411,24 @@
 
 <h2 align="center">Resume</h2>
 
+<p align="center">A closer look at my experience, skills and projects.</p>
+
 <div align="center">
 <table>
 <tr>
-<td width="65%" valign="middle">
-<b>📄 A closer look at my experience.</b><br>
-<div align="justify">Explore my professional background, technical skills, education and selected project experience through my professional CV. I am also building a QA agent and growing my AI agent testing skills.</div>
-<sub><b>Focus:</b> QA Automation &amp; AI Agents | <b>Experience:</b> Web, App, API &amp; ERP</sub>
+<td width="25%" align="center" valign="middle">
+<b>🎯 Focus</b><br>
+<sub>QA Automation &amp; AI Agents</sub>
 </td>
-<td width="35%" align="center" valign="middle">
+<td width="25%" align="center" valign="middle">
+<b>💼 Experience</b><br>
+<sub>Web, App, API &amp; ERP</sub>
+</td>
+<td width="25%" align="center" valign="middle">
 <a href="cv.pdf"><img src="https://img.shields.io/badge/%F0%9F%91%81%EF%B8%8F_View_Resume-1F2737?style=for-the-badge" alt="View Resume"></a>
-<a href="https://github.com/Sk-Sadi-Bandan/Sk-Sadi-Bandan/raw/main/cv.pdf"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Download_CV-1F2737?style=for-the-badge" alt="Download CV"></a>
+</td>
+<td width="25%" align="center" valign="middle">
+<a href="https://github.com/Sk-Sadi-Bandan/Sk-Sadi-Bandan/raw/main/cv.pdf"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Download_Resume-3EA2F8?style=for-the-badge" alt="Download Resume"></a>
 </td>
 </tr>
 </table>
@@ -429,15 +436,17 @@
 
 ---
 
-## Get in touch
+<h2 align="center">Get in touch</h2>
 
 <div align="center">
 
-Building AI products or need QA and test work? Let's talk about manual and automation testing for web and mobile apps, plus testing LLM features, RAG pipelines and AI agents.
+<p align="center">Building AI products or need QA and test work? Let's talk about manual and automation testing for web and mobile apps, plus testing LLM features, RAG pipelines and AI agents.</p>
 
 <a href="mailto:ssbandan313@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://github.com/Sk-Sadi-Bandan"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 <a href="https://www.linkedin.com/in/sheikhsadibandan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+<a href="https://sk-sadi-bandan.github.io/"><img src="https://img.shields.io/badge/Portfolio-3EA2F8?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+<a href="cv.pdf"><img src="https://img.shields.io/badge/Resume_%2F_CV-1F2737?style=for-the-badge" alt="Resume / CV"></a>
 
 ssbandan313@gmail.com<br>Dhaka, Bangladesh
 
