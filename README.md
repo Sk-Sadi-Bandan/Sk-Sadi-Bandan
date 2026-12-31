@@ -12,9 +12,9 @@
 <p align="justify">I am an SQA Engineer with more than three years of experience in manual and automation testing of web and mobile apps. I currently work as an Associate QA Engineer at iFarmer Limited, where I test a Supply Chain Finance application and an ERP system, and earlier held QA automation roles at Spectrum Software & Consulting and Quality UP Service. My skills include Selenium, Cypress, Appium, Robot Framework, Postman, JMeter and K6, along with Generative AI, LLM and RAG testing, and AI agents.</p>
 
 <p align="center">
-<a href="mailto:ssbandan313@gmail.com"><img src="https://img.shields.io/badge/Hire_me-3EA2F8?style=for-the-badge&logo=gmail&logoColor=white" alt="Hire me"></a>
-<a href="https://github.com/Sk-Sadi-Bandan"><img src="https://img.shields.io/badge/My_GitHub-0D111B?style=for-the-badge&logo=github&logoColor=white" alt="My GitHub"></a>
-<a href="https://sk-sadi-bandan.github.io/"><img src="https://img.shields.io/badge/Portfolio-0D111B?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+<a href="mailto:ssbandan313@gmail.com"><img src="labels/hire-me-l-icon.svg" alt="Hire me"></a>
+<a href="https://github.com/Sk-Sadi-Bandan"><img src="labels/my-github-l-icon.svg" alt="My GitHub"></a>
+<a href="https://sk-sadi-bandan.github.io/"><img src="labels/portfolio-l.svg" alt="Portfolio"></a>
 </p>
 
 ---
@@ -23,52 +23,52 @@
 
 <h3 align="center">🤖 Test Automation</h3>
 <p align="center">
-<picture><img src="https://img.shields.io/badge/Selenium-1F2737?style=for-the-badge&logo=selenium&logoColor=3EA2F8" alt="Selenium"></picture>
-<picture><img src="https://img.shields.io/badge/Cypress-1F2737?style=for-the-badge&logo=cypress&logoColor=3EA2F8" alt="Cypress"></picture>
-<picture><img src="https://img.shields.io/badge/Appium-1F2737?style=for-the-badge&logo=appium&logoColor=3EA2F8" alt="Appium"></picture>
-<picture><img src="https://img.shields.io/badge/Robot_Framework-1F2737?style=for-the-badge&logo=robotframework&logoColor=3EA2F8" alt="Robot Framework"></picture>
-<picture><img src="https://img.shields.io/badge/Python-1F2737?style=for-the-badge&logo=python&logoColor=3EA2F8" alt="Python"></picture>
-<picture><img src="https://img.shields.io/badge/Java-1F2737?style=for-the-badge&logo=openjdk&logoColor=3EA2F8" alt="Java"></picture>
+<picture><img src="labels/selenium-l-icon.svg" alt="Selenium"></picture>
+<picture><img src="labels/cypress-l-icon.svg" alt="Cypress"></picture>
+<picture><img src="labels/appium-l-icon.svg" alt="Appium"></picture>
+<picture><img src="labels/robot-framework-l-icon.svg" alt="Robot Framework"></picture>
+<picture><img src="labels/python-l-icon.svg" alt="Python"></picture>
+<picture><img src="labels/java-l-icon.svg" alt="Java"></picture>
 </p>
 
 <h3 align="center">🔌 API &amp; Performance Testing</h3>
 <p align="center">
-<picture><img src="https://img.shields.io/badge/Postman-1F2737?style=for-the-badge&logo=postman&logoColor=3EA2F8" alt="Postman"></picture>
-<picture><img src="https://img.shields.io/badge/Swagger-1F2737?style=for-the-badge&logo=swagger&logoColor=3EA2F8" alt="Swagger"></picture>
-<picture><img src="https://img.shields.io/badge/%F0%9F%94%97_API--first_Apps-1F2737?style=for-the-badge" alt="API-first Apps"></picture>
-<picture><img src="https://img.shields.io/badge/JMeter-1F2737?style=for-the-badge&logo=apachejmeter&logoColor=3EA2F8" alt="JMeter"></picture>
-<picture><img src="https://img.shields.io/badge/K6-1F2737?style=for-the-badge&logo=k6&logoColor=3EA2F8" alt="K6"></picture>
+<picture><img src="labels/postman-l-icon.svg" alt="Postman"></picture>
+<picture><img src="labels/swagger-l-icon.svg" alt="Swagger"></picture>
+<picture><img src="labels/api-first-apps-l.svg" alt="API-first Apps"></picture>
+<picture><img src="labels/jmeter-l-icon.svg" alt="JMeter"></picture>
+<picture><img src="labels/k6-l-icon.svg" alt="K6"></picture>
 </p>
 
 <h3 align="center">📋 Test Design &amp; Project Tracking</h3>
 <p align="center">
-<picture><img src="https://img.shields.io/badge/%F0%9F%93%9D_Test_Plans-1F2737?style=for-the-badge" alt="Test Plans"></picture>
-<picture><img src="https://img.shields.io/badge/%E2%9C%85_Test_Cases-1F2737?style=for-the-badge" alt="Test Cases"></picture>
-<picture><img src="https://img.shields.io/badge/%F0%9F%94%81_STLC-1F2737?style=for-the-badge" alt="STLC"></picture>
-<picture><img src="https://img.shields.io/badge/%F0%9F%94%84_SDLC-1F2737?style=for-the-badge" alt="SDLC"></picture>
-<picture><img src="https://img.shields.io/badge/Jira-1F2737?style=for-the-badge&logo=jira&logoColor=3EA2F8" alt="Jira"></picture>
-<picture><img src="https://img.shields.io/badge/%F0%9F%93%8C_Azure_Boards-1F2737?style=for-the-badge" alt="Azure Boards"></picture>
+<picture><img src="labels/test-plans-l.svg" alt="Test Plans"></picture>
+<picture><img src="labels/test-cases-l.svg" alt="Test Cases"></picture>
+<picture><img src="labels/stlc-l.svg" alt="STLC"></picture>
+<picture><img src="labels/sdlc-l.svg" alt="SDLC"></picture>
+<picture><img src="labels/jira-l-icon.svg" alt="Jira"></picture>
+<picture><img src="labels/azure-boards-l.svg" alt="Azure Boards"></picture>
 </p>
 
 <h3 align="center">🗄️ Database &amp; Version Control</h3>
 <p align="center">
-<picture><img src="https://img.shields.io/badge/%F0%9F%9B%A2%EF%B8%8F_SQL-1F2737?style=for-the-badge" alt="SQL"></picture>
-<picture><img src="https://img.shields.io/badge/PostgreSQL-1F2737?style=for-the-badge&logo=postgresql&logoColor=3EA2F8" alt="PostgreSQL"></picture>
-<picture><img src="https://img.shields.io/badge/Git-1F2737?style=for-the-badge&logo=git&logoColor=3EA2F8" alt="Git"></picture>
-<picture><img src="https://img.shields.io/badge/GitHub-1F2737?style=for-the-badge&logo=github&logoColor=3EA2F8" alt="GitHub"></picture>
-<picture><img src="https://img.shields.io/badge/GitLab-1F2737?style=for-the-badge&logo=gitlab&logoColor=3EA2F8" alt="GitLab"></picture>
+<picture><img src="labels/sql-l.svg" alt="SQL"></picture>
+<picture><img src="labels/postgresql-l-icon.svg" alt="PostgreSQL"></picture>
+<picture><img src="labels/git-l-icon.svg" alt="Git"></picture>
+<picture><img src="labels/github-l-icon.svg" alt="GitHub"></picture>
+<picture><img src="labels/gitlab-l-icon.svg" alt="GitLab"></picture>
 </p>
 
 <h3 align="center">🧠 AI &amp; LLM</h3>
 <p align="center">
-<picture><img src="https://img.shields.io/badge/%E2%9C%A8_Generative_AI-1F2737?style=for-the-badge" alt="Generative AI"></picture>
-<picture><img src="https://img.shields.io/badge/Gemini_API-1F2737?style=for-the-badge&logo=googlegemini&logoColor=3EA2F8" alt="Gemini API"></picture>
-<picture><img src="https://img.shields.io/badge/%F0%9F%A7%A9_LLM_Fundamentals-1F2737?style=for-the-badge" alt="LLM Fundamentals"></picture>
-<picture><img src="https://img.shields.io/badge/%F0%9F%8E%9B%EF%B8%8F_Context_Engineering-1F2737?style=for-the-badge" alt="Context Engineering"></picture>
-<picture><img src="https://img.shields.io/badge/%F0%9F%92%AC_Prompt_Design-1F2737?style=for-the-badge" alt="Prompt Design"></picture>
-<picture><img src="https://img.shields.io/badge/%F0%9F%94%8D_RAG_%26_Grounding-1F2737?style=for-the-badge" alt="RAG &amp; Grounding"></picture>
-<picture><img src="https://img.shields.io/badge/%F0%9F%A7%AA_RAG_Pipeline_Testing-1F2737?style=for-the-badge" alt="RAG Pipeline Testing"></picture>
-<picture><img src="https://img.shields.io/badge/%F0%9F%A4%96_AI_Agents-1F2737?style=for-the-badge" alt="AI Agents"></picture>
+<picture><img src="labels/generative-ai-l.svg" alt="Generative AI"></picture>
+<picture><img src="labels/gemini-api-l-icon.svg" alt="Gemini API"></picture>
+<picture><img src="labels/llm-fundamentals-l.svg" alt="LLM Fundamentals"></picture>
+<picture><img src="labels/context-engineering-l.svg" alt="Context Engineering"></picture>
+<picture><img src="labels/prompt-design-l.svg" alt="Prompt Design"></picture>
+<picture><img src="labels/rag-and-grounding-l.svg" alt="RAG &amp; Grounding"></picture>
+<picture><img src="labels/rag-pipeline-testing-l.svg" alt="RAG Pipeline Testing"></picture>
+<picture><img src="labels/ai-agents-l.svg" alt="AI Agents"></picture>
 </p>
 
 ---
@@ -84,14 +84,14 @@
 <div align="justify">Manual and automated testing of a Supply Chain Finance app and an ERP system, with defect reporting.</div>
 </td>
 <td width="35%" align="center" valign="middle">
-<picture><img src="https://img.shields.io/badge/Appium-1F2737?style=flat-square&logo=appium&logoColor=3EA2F8" alt="Appium"></picture>
-<picture><img src="https://img.shields.io/badge/Robot_Framework-1F2737?style=flat-square&logo=robotframework&logoColor=3EA2F8" alt="Robot Framework"></picture>
-<picture><img src="https://img.shields.io/badge/Python-1F2737?style=flat-square&logo=python&logoColor=3EA2F8" alt="Python"></picture>
-<picture><img src="https://img.shields.io/badge/%F0%9F%8F%A2_ERP_Testing-1F2737?style=flat-square" alt="ERP Testing"></picture>
-<picture><img src="https://img.shields.io/badge/%E2%9C%A8_Generative_AI-1F2737?style=flat-square" alt="Generative AI"></picture>
-<picture><img src="https://img.shields.io/badge/%F0%9F%A7%A9_LLM-1F2737?style=flat-square" alt="LLM"></picture>
-<picture><img src="https://img.shields.io/badge/%F0%9F%8E%9B%EF%B8%8F_Context_Engineering-1F2737?style=flat-square" alt="Context Engineering"></picture>
-<picture><img src="https://img.shields.io/badge/%F0%9F%A4%96_AI_Agents-1F2737?style=flat-square" alt="AI Agents"></picture>
+<picture><img src="labels/appium-s-icon.svg" alt="Appium"></picture>
+<picture><img src="labels/robot-framework-s-icon.svg" alt="Robot Framework"></picture>
+<picture><img src="labels/python-s-icon.svg" alt="Python"></picture>
+<picture><img src="labels/erp-testing-s.svg" alt="ERP Testing"></picture>
+<picture><img src="labels/generative-ai-s.svg" alt="Generative AI"></picture>
+<picture><img src="labels/llm-s.svg" alt="LLM"></picture>
+<picture><img src="labels/context-engineering-s.svg" alt="Context Engineering"></picture>
+<picture><img src="labels/ai-agents-s.svg" alt="AI Agents"></picture>
 </td>
 </tr>
 <tr>
@@ -101,12 +101,12 @@
 <div align="justify">Tested Supply Chain Finance banking software and its app: test plans, test cases, manual and automated runs.</div>
 </td>
 <td width="35%" align="center" valign="middle">
-<picture><img src="https://img.shields.io/badge/%F0%9F%93%9D_Test_Plans-1F2737?style=flat-square" alt="Test Plans"></picture>
-<picture><img src="https://img.shields.io/badge/%E2%9C%85_Test_Cases-1F2737?style=flat-square" alt="Test Cases"></picture>
-<picture><img src="https://img.shields.io/badge/%E2%9A%99%EF%B8%8F_Automation-1F2737?style=flat-square" alt="Automation"></picture>
-<picture><img src="https://img.shields.io/badge/%E2%9C%A8_Generative_AI-1F2737?style=flat-square" alt="Generative AI"></picture>
-<picture><img src="https://img.shields.io/badge/%F0%9F%A7%AA_RAG_Pipeline_Testing-1F2737?style=flat-square" alt="RAG Pipeline Testing"></picture>
-<picture><img src="https://img.shields.io/badge/%F0%9F%94%97_API--first_Apps-1F2737?style=flat-square" alt="API-first Apps"></picture>
+<picture><img src="labels/test-plans-s.svg" alt="Test Plans"></picture>
+<picture><img src="labels/test-cases-s.svg" alt="Test Cases"></picture>
+<picture><img src="labels/automation-s.svg" alt="Automation"></picture>
+<picture><img src="labels/generative-ai-s.svg" alt="Generative AI"></picture>
+<picture><img src="labels/rag-pipeline-testing-s.svg" alt="RAG Pipeline Testing"></picture>
+<picture><img src="labels/api-first-apps-s.svg" alt="API-first Apps"></picture>
 </td>
 </tr>
 <tr>
@@ -116,10 +116,10 @@
 <div align="justify">Designed test cases, ran manual and automated web and app tests, and logged defects with developers.</div>
 </td>
 <td width="35%" align="center" valign="middle">
-<picture><img src="https://img.shields.io/badge/Cypress-1F2737?style=flat-square&logo=cypress&logoColor=3EA2F8" alt="Cypress"></picture>
-<picture><img src="https://img.shields.io/badge/Selenium-1F2737?style=flat-square&logo=selenium&logoColor=3EA2F8" alt="Selenium"></picture>
-<picture><img src="https://img.shields.io/badge/Java-1F2737?style=flat-square&logo=openjdk&logoColor=3EA2F8" alt="Java"></picture>
-<picture><img src="https://img.shields.io/badge/Python-1F2737?style=flat-square&logo=python&logoColor=3EA2F8" alt="Python"></picture>
+<picture><img src="labels/cypress-s-icon.svg" alt="Cypress"></picture>
+<picture><img src="labels/selenium-s-icon.svg" alt="Selenium"></picture>
+<picture><img src="labels/java-s-icon.svg" alt="Java"></picture>
+<picture><img src="labels/python-s-icon.svg" alt="Python"></picture>
 </td>
 </tr>
 <tr>
@@ -129,9 +129,9 @@
 <div align="justify">Looked after the lab website, project management and social media.</div>
 </td>
 <td width="35%" align="center" valign="middle">
-<picture><img src="https://img.shields.io/badge/%F0%9F%8C%90_Website-1F2737?style=flat-square" alt="Website"></picture>
-<picture><img src="https://img.shields.io/badge/%F0%9F%93%8B_Project_Management-1F2737?style=flat-square" alt="Project Management"></picture>
-<picture><img src="https://img.shields.io/badge/%F0%9F%93%A3_Social_Media-1F2737?style=flat-square" alt="Social Media"></picture>
+<picture><img src="labels/website-s.svg" alt="Website"></picture>
+<picture><img src="labels/project-management-s.svg" alt="Project Management"></picture>
+<picture><img src="labels/social-media-s.svg" alt="Social Media"></picture>
 </td>
 </tr>
 <tr>
@@ -141,10 +141,10 @@
 <div align="justify">Project and thesis work, patent and publication activities.</div>
 </td>
 <td width="35%" align="center" valign="middle">
-<picture><img src="https://img.shields.io/badge/%F0%9F%94%8E_Research-1F2737?style=flat-square" alt="Research"></picture>
-<picture><img src="https://img.shields.io/badge/%F0%9F%93%98_Thesis-1F2737?style=flat-square" alt="Thesis"></picture>
-<picture><img src="https://img.shields.io/badge/%F0%9F%92%A1_Patent-1F2737?style=flat-square" alt="Patent"></picture>
-<picture><img src="https://img.shields.io/badge/%F0%9F%93%84_Publication-1F2737?style=flat-square" alt="Publication"></picture>
+<picture><img src="labels/research-s.svg" alt="Research"></picture>
+<picture><img src="labels/thesis-s.svg" alt="Thesis"></picture>
+<picture><img src="labels/patent-s.svg" alt="Patent"></picture>
+<picture><img src="labels/publication-s.svg" alt="Publication"></picture>
 </td>
 </tr>
 </table>
@@ -162,11 +162,11 @@
 <div align="justify">AI assistant for manual QA engineers: test cases, bug reports, checklists, screenshot review and test run tracking. Needs a password.</div>
 </td>
 <td width="35%" align="center" valign="middle">
-<picture><img src="https://img.shields.io/badge/Next.js-1F2737?style=flat-square&logo=nextdotjs&logoColor=3EA2F8" alt="Next.js"></picture>
-<picture><img src="https://img.shields.io/badge/React-1F2737?style=flat-square&logo=react&logoColor=3EA2F8" alt="React"></picture>
-<picture><img src="https://img.shields.io/badge/Gemini_API-1F2737?style=flat-square&logo=googlegemini&logoColor=3EA2F8" alt="Gemini API"></picture>
-<picture><img src="https://img.shields.io/badge/Cloudflare_Workers_AI-1F2737?style=flat-square&logo=cloudflare&logoColor=3EA2F8" alt="Cloudflare Workers AI"></picture>
-<picture><img src="https://img.shields.io/badge/Vercel-1F2737?style=flat-square&logo=vercel&logoColor=3EA2F8" alt="Vercel"></picture>
+<picture><img src="labels/next-js-s-icon.svg" alt="Next.js"></picture>
+<picture><img src="labels/react-s-icon.svg" alt="React"></picture>
+<picture><img src="labels/gemini-api-s-icon.svg" alt="Gemini API"></picture>
+<picture><img src="labels/cloudflare-workers-ai-s-icon.svg" alt="Cloudflare Workers AI"></picture>
+<picture><img src="labels/vercel-s-icon.svg" alt="Vercel"></picture>
 </td>
 </tr>
 <tr>
@@ -175,8 +175,8 @@
 <div align="justify">QA agent for the OrangeHRM demo on web and Android: Login, PIM, Leave and Attendance, with Leave as the main test.</div>
 </td>
 <td width="35%" align="center" valign="middle">
-<picture><img src="https://img.shields.io/badge/%F0%9F%8E%BC_Maestro_CLI-1F2737?style=flat-square" alt="Maestro CLI"></picture>
-<picture><img src="https://img.shields.io/badge/Android-1F2737?style=flat-square&logo=android&logoColor=3EA2F8" alt="Android"></picture>
+<picture><img src="labels/maestro-cli-s.svg" alt="Maestro CLI"></picture>
+<picture><img src="labels/android-s-icon.svg" alt="Android"></picture>
 </td>
 </tr>
 <tr>
@@ -185,8 +185,8 @@
 <div align="justify">Mobile test automation with readable, keyword-driven test cases that can be re-run.</div>
 </td>
 <td width="35%" align="center" valign="middle">
-<picture><img src="https://img.shields.io/badge/Robot_Framework-1F2737?style=flat-square&logo=robotframework&logoColor=3EA2F8" alt="Robot Framework"></picture>
-<picture><img src="https://img.shields.io/badge/Appium-1F2737?style=flat-square&logo=appium&logoColor=3EA2F8" alt="Appium"></picture>
+<picture><img src="labels/robot-framework-s-icon.svg" alt="Robot Framework"></picture>
+<picture><img src="labels/appium-s-icon.svg" alt="Appium"></picture>
 </td>
 </tr>
 <tr>
@@ -195,9 +195,9 @@
 <div align="justify">Test cases and automated tests for the Daraz e-commerce website and mobile app.</div>
 </td>
 <td width="35%" align="center" valign="middle">
-<picture><img src="https://img.shields.io/badge/Selenium-1F2737?style=flat-square&logo=selenium&logoColor=3EA2F8" alt="Selenium"></picture>
-<picture><img src="https://img.shields.io/badge/Java-1F2737?style=flat-square&logo=openjdk&logoColor=3EA2F8" alt="Java"></picture>
-<picture><img src="https://img.shields.io/badge/Python-1F2737?style=flat-square&logo=python&logoColor=3EA2F8" alt="Python"></picture>
+<picture><img src="labels/selenium-s-icon.svg" alt="Selenium"></picture>
+<picture><img src="labels/java-s-icon.svg" alt="Java"></picture>
+<picture><img src="labels/python-s-icon.svg" alt="Python"></picture>
 </td>
 </tr>
 <tr>
@@ -206,7 +206,7 @@
 <div align="justify">Test case writing and web automation for the Swag Labs demo store.</div>
 </td>
 <td width="35%" align="center" valign="middle">
-<picture><img src="https://img.shields.io/badge/Cypress-1F2737?style=flat-square&logo=cypress&logoColor=3EA2F8" alt="Cypress"></picture>
+<picture><img src="labels/cypress-s-icon.svg" alt="Cypress"></picture>
 </td>
 </tr>
 <tr>
@@ -215,8 +215,8 @@
 <div align="justify">Manual and automated testing of both websites to find problems and confirm expected behaviour.</div>
 </td>
 <td width="35%" align="center" valign="middle">
-<picture><img src="https://img.shields.io/badge/%F0%9F%96%B1%EF%B8%8F_Manual_Testing-1F2737?style=flat-square" alt="Manual Testing"></picture>
-<picture><img src="https://img.shields.io/badge/%E2%9A%99%EF%B8%8F_Automation-1F2737?style=flat-square" alt="Automation"></picture>
+<picture><img src="labels/manual-testing-s.svg" alt="Manual Testing"></picture>
+<picture><img src="labels/automation-s.svg" alt="Automation"></picture>
 </td>
 </tr>
 <tr>
@@ -225,8 +225,8 @@
 <div align="justify">Testing the Swagger, Reqres and HTTPBin practice services and checking their responses.</div>
 </td>
 <td width="35%" align="center" valign="middle">
-<picture><img src="https://img.shields.io/badge/Postman-1F2737?style=flat-square&logo=postman&logoColor=3EA2F8" alt="Postman"></picture>
-<picture><img src="https://img.shields.io/badge/Swagger-1F2737?style=flat-square&logo=swagger&logoColor=3EA2F8" alt="Swagger"></picture>
+<picture><img src="labels/postman-s-icon.svg" alt="Postman"></picture>
+<picture><img src="labels/swagger-s-icon.svg" alt="Swagger"></picture>
 </td>
 </tr>
 <tr>
@@ -235,11 +235,11 @@
 <div align="justify">Software development project with an HTML, CSS and JavaScript interface, PHP logic and MySQL queries.</div>
 </td>
 <td width="35%" align="center" valign="middle">
-<picture><img src="https://img.shields.io/badge/PHP-1F2737?style=flat-square&logo=php&logoColor=3EA2F8" alt="PHP"></picture>
-<picture><img src="https://img.shields.io/badge/MySQL-1F2737?style=flat-square&logo=mysql&logoColor=3EA2F8" alt="MySQL"></picture>
-<picture><img src="https://img.shields.io/badge/JavaScript-1F2737?style=flat-square&logo=javascript&logoColor=3EA2F8" alt="JavaScript"></picture>
-<picture><img src="https://img.shields.io/badge/HTML-1F2737?style=flat-square&logo=html5&logoColor=3EA2F8" alt="HTML"></picture>
-<picture><img src="https://img.shields.io/badge/CSS-1F2737?style=flat-square&logo=css&logoColor=3EA2F8" alt="CSS"></picture>
+<picture><img src="labels/php-s-icon.svg" alt="PHP"></picture>
+<picture><img src="labels/mysql-s-icon.svg" alt="MySQL"></picture>
+<picture><img src="labels/javascript-s-icon.svg" alt="JavaScript"></picture>
+<picture><img src="labels/html-s-icon.svg" alt="HTML"></picture>
+<picture><img src="labels/css-s-icon.svg" alt="CSS"></picture>
 </td>
 </tr>
 <tr>
@@ -248,8 +248,8 @@
 <div align="justify">Create, read, update and delete items and their descriptions.</div>
 </td>
 <td width="35%" align="center" valign="middle">
-<picture><img src="https://img.shields.io/badge/Python-1F2737?style=flat-square&logo=python&logoColor=3EA2F8" alt="Python"></picture>
-<picture><img src="https://img.shields.io/badge/Django-1F2737?style=flat-square&logo=django&logoColor=3EA2F8" alt="Django"></picture>
+<picture><img src="labels/python-s-icon.svg" alt="Python"></picture>
+<picture><img src="labels/django-s-icon.svg" alt="Django"></picture>
 </td>
 </tr>
 </table>
@@ -267,8 +267,8 @@
 <sub>14th International Conference on Computing Communication and Networking Technologies</sub>
 </td>
 <td width="35%" align="center" valign="middle">
-<picture><img src="https://img.shields.io/badge/%F0%9F%8E%93_ICCCNT-1F2737?style=flat-square" alt="ICCCNT"></picture>
-<picture><img src="https://img.shields.io/badge/%F0%9F%97%93%EF%B8%8F_2023-1F2737?style=flat-square" alt="2023"></picture>
+<picture><img src="labels/icccnt-s.svg" alt="ICCCNT"></picture>
+<picture><img src="labels/2023-s.svg" alt="2023"></picture>
 </td>
 </tr>
 <tr>
@@ -277,8 +277,8 @@
 <sub>International Conference for Advancement in Technology</sub>
 </td>
 <td width="35%" align="center" valign="middle">
-<picture><img src="https://img.shields.io/badge/%F0%9F%8E%93_ICONAT-1F2737?style=flat-square" alt="ICONAT"></picture>
-<picture><img src="https://img.shields.io/badge/%F0%9F%97%93%EF%B8%8F_2023-1F2737?style=flat-square" alt="2023"></picture>
+<picture><img src="labels/iconat-s.svg" alt="ICONAT"></picture>
+<picture><img src="labels/2023-s.svg" alt="2023"></picture>
 </td>
 </tr>
 <tr>
@@ -287,8 +287,8 @@
 <sub>13th International Conference on Computing Communication and Networking Technologies</sub>
 </td>
 <td width="35%" align="center" valign="middle">
-<picture><img src="https://img.shields.io/badge/%F0%9F%8E%93_ICCCNT-1F2737?style=flat-square" alt="ICCCNT"></picture>
-<picture><img src="https://img.shields.io/badge/%F0%9F%97%93%EF%B8%8F_2022-1F2737?style=flat-square" alt="2022"></picture>
+<picture><img src="labels/icccnt-s.svg" alt="ICCCNT"></picture>
+<picture><img src="labels/2022-s.svg" alt="2022"></picture>
 </td>
 </tr>
 <tr>
@@ -297,8 +297,8 @@
 <sub>13th International Conference on Computing Communication and Networking Technologies</sub>
 </td>
 <td width="35%" align="center" valign="middle">
-<picture><img src="https://img.shields.io/badge/%F0%9F%8E%93_ICCCNT-1F2737?style=flat-square" alt="ICCCNT"></picture>
-<picture><img src="https://img.shields.io/badge/%F0%9F%97%93%EF%B8%8F_2022-1F2737?style=flat-square" alt="2022"></picture>
+<picture><img src="labels/icccnt-s.svg" alt="ICCCNT"></picture>
+<picture><img src="labels/2022-s.svg" alt="2022"></picture>
 </td>
 </tr>
 </table>
@@ -313,21 +313,21 @@
 <tr>
 <td width="50%" align="center" valign="middle">
 <b>👑 President</b><br>DIU Embedded System Research Lab<br>
-<picture><img src="https://img.shields.io/badge/%F0%9F%97%93%EF%B8%8F_Oct_2022_%E2%80%93_Apr_2023-1F2737?style=flat-square" alt="Oct 2022 – Apr 2023"></picture>
+<picture><img src="labels/oct-2022-apr-2023-s.svg" alt="Oct 2022 – Apr 2023"></picture>
 </td>
 <td width="50%" align="center" valign="middle">
 <b>📝 General Secretary</b><br>DIU Embedded System Research Lab<br>
-<picture><img src="https://img.shields.io/badge/%F0%9F%97%93%EF%B8%8F_Mar_2022_%E2%80%93_Oct_2022-1F2737?style=flat-square" alt="Mar 2022 – Oct 2022"></picture>
+<picture><img src="labels/mar-2022-oct-2022-s.svg" alt="Mar 2022 – Oct 2022"></picture>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="middle">
 <b>🎖️ Cadet Lance Corporal</b><br>Bangladesh National Cadet Corps<br>
-<picture><img src="https://img.shields.io/badge/%F0%9F%97%93%EF%B8%8F_Mar_2020_%E2%80%93_Jun_2023-1F2737?style=flat-square" alt="Mar 2020 – Jun 2023"></picture>
+<picture><img src="labels/mar-2020-jun-2023-s.svg" alt="Mar 2020 – Jun 2023"></picture>
 </td>
 <td width="50%" align="center" valign="middle">
 <b>⚙️ Executive</b><br>DIU Robotics Club<br>
-<picture><img src="https://img.shields.io/badge/%F0%9F%97%93%EF%B8%8F_Jan_2021_%E2%80%93_Feb_2022-1F2737?style=flat-square" alt="Jan 2021 – Feb 2022"></picture>
+<picture><img src="labels/jan-2021-feb-2022-s.svg" alt="Jan 2021 – Feb 2022"></picture>
 </td>
 </tr>
 </table>
@@ -341,43 +341,43 @@
 <table>
 <tr>
 <td width="33%" align="center" valign="middle">
-<picture><img src="https://img.shields.io/badge/%F0%9F%93%9C_ISTQB-3EA2F8?style=flat-square" alt="ISTQB"></picture><br>
+<picture><img src="labels/istqb-s.svg" alt="ISTQB"></picture><br>
 <sub>International Software Testing Qualifications Board</sub>
 </td>
 <td width="33%" align="center" valign="middle">
-<picture><img src="https://img.shields.io/badge/%F0%9F%93%9C_SQA_Crash_Course-3EA2F8?style=flat-square" alt="SQA Crash Course"></picture><br>
+<picture><img src="labels/sqa-crash-course-s.svg" alt="SQA Crash Course"></picture><br>
 <sub>Ostad</sub>
 </td>
 <td width="33%" align="center" valign="middle">
-<picture><img src="https://img.shields.io/badge/%F0%9F%93%9C_SQA%3A_Introduction_%26_Prospects-3EA2F8?style=flat-square" alt="SQA: Introduction &amp; Prospects"></picture><br>
+<picture><img src="labels/sqa-introduction-and-prospects-s.svg" alt="SQA: Introduction &amp; Prospects"></picture><br>
 <sub>Ostad</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" align="center" valign="middle">
-<picture><img src="https://img.shields.io/badge/%F0%9F%93%9C_CSE_Fundamental-3EA2F8?style=flat-square" alt="CSE Fundamental"></picture><br>
+<picture><img src="labels/cse-fundamental-s.svg" alt="CSE Fundamental"></picture><br>
 <sub>Phitron</sub>
 </td>
 <td width="33%" align="center" valign="middle">
-<picture><img src="https://img.shields.io/badge/%F0%9F%93%9C_Introduction_to_Data_Science-3EA2F8?style=flat-square" alt="Introduction to Data Science"></picture><br>
+<picture><img src="labels/introduction-to-data-science-s.svg" alt="Introduction to Data Science"></picture><br>
 <sub>Cognitive Class</sub>
 </td>
 <td width="33%" align="center" valign="middle">
-<picture><img src="https://img.shields.io/badge/%F0%9F%93%9C_Python_for_Data_Science-3EA2F8?style=flat-square" alt="Python for Data Science"></picture><br>
+<picture><img src="labels/python-for-data-science-s.svg" alt="Python for Data Science"></picture><br>
 <sub>Cognitive Class</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" align="center" valign="middle">
-<picture><img src="https://img.shields.io/badge/%F0%9F%93%9C_Thinking_in_Object_Oriented_Programming-3EA2F8?style=flat-square" alt="Thinking in Object Oriented Programming"></picture><br>
+<picture><img src="labels/thinking-in-object-oriented-programming-s.svg" alt="Thinking in Object Oriented Programming"></picture><br>
 <sub>Goedu</sub>
 </td>
 <td width="33%" align="center" valign="middle">
-<picture><img src="https://img.shields.io/badge/%F0%9F%93%9C_C_Programming_Language-3EA2F8?style=flat-square" alt="C Programming Language"></picture><br>
+<picture><img src="labels/c-programming-language-s.svg" alt="C Programming Language"></picture><br>
 <sub>IKHWAN Institute</sub>
 </td>
 <td width="33%" align="center" valign="middle">
-<picture><img src="https://img.shields.io/badge/%F0%9F%93%9C_Communication_Skill-3EA2F8?style=flat-square" alt="Communication Skill"></picture><br>
+<picture><img src="labels/communication-skill-s.svg" alt="Communication Skill"></picture><br>
 <sub>10 Minute School</sub>
 </td>
 </tr>
@@ -425,10 +425,10 @@
 <sub>Web, App, API &amp; ERP</sub>
 </td>
 <td width="25%" align="center" valign="middle">
-<a href="cv.pdf"><img src="https://img.shields.io/badge/%F0%9F%91%81%EF%B8%8F_View_Resume-1F2737?style=for-the-badge" alt="View Resume"></a>
+<a href="cv.pdf"><img src="labels/view-resume-l.svg" alt="View Resume"></a>
 </td>
 <td width="25%" align="center" valign="middle">
-<a href="https://github.com/Sk-Sadi-Bandan/Sk-Sadi-Bandan/raw/main/cv.pdf"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Download_Resume-3EA2F8?style=for-the-badge" alt="Download Resume"></a>
+<a href="https://github.com/Sk-Sadi-Bandan/Sk-Sadi-Bandan/raw/main/cv.pdf"><img src="labels/download-resume-l.svg" alt="Download Resume"></a>
 </td>
 </tr>
 </table>
@@ -442,11 +442,11 @@
 
 <p align="center">Building AI products or need QA and test work? Let's talk about manual and automation testing for web and mobile apps, plus testing LLM features, RAG pipelines and AI agents.</p>
 
-<a href="mailto:ssbandan313@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://github.com/Sk-Sadi-Bandan"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-<a href="https://www.linkedin.com/in/sheikhsadibandan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-<a href="https://sk-sadi-bandan.github.io/"><img src="https://img.shields.io/badge/Portfolio-3EA2F8?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
-<a href="cv.pdf"><img src="https://img.shields.io/badge/Resume_%2F_CV-1F2737?style=for-the-badge" alt="Resume / CV"></a>
+<a href="mailto:ssbandan313@gmail.com"><img src="labels/email-l-icon.svg" alt="Email"></a>
+<a href="https://github.com/Sk-Sadi-Bandan"><img src="labels/github-l-icon.svg" alt="GitHub"></a>
+<a href="https://www.linkedin.com/in/sheikhsadibandan"><img src="labels/linkedin-l.svg" alt="LinkedIn"></a>
+<a href="https://sk-sadi-bandan.github.io/"><img src="labels/portfolio-l.svg" alt="Portfolio"></a>
+<a href="cv.pdf"><img src="labels/resume-cv-l.svg" alt="Resume / CV"></a>
 
 ssbandan313@gmail.com<br>Dhaka, Bangladesh
 
