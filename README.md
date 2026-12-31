@@ -21,24 +21,55 @@
 
 ## Skills
 
-| Skill | Tools and topics | Result |
-|---|---|:---:|
-| **Web Automation** | Selenium (Java, Python), Cypress | ✅ PASS |
-| **App Automation** | Appium, Robot Framework, Python | ✅ PASS |
-| **API & Microservices Testing** | Postman, Swagger, API-first apps | ✅ PASS |
-| **Load Testing** | JMeter, K6 | ✅ PASS |
-| **Test Design** | Test plans, test cases, STLC, SDLC | ✅ PASS |
-| **Database** | SQL, PostgreSQL | ✅ PASS |
-| **Project Tracking** | Jira, GitLab, Azure Boards | ✅ PASS |
-| **Version Control** | Git, GitLab, GitHub | ✅ PASS |
-| **LLM Fundamentals** | Tokenization, top-k/top-p, embeddings | ✅ PASS |
-| **Context Engineering** | Token economics, routing, prompts, memory | ✅ PASS |
-| **RAG & Grounding** | Vector search, custom retrieval, reranking | ✅ PASS |
-| **RAG Pipeline Testing** | Ingestion, retrieval, answer relevance | ✅ PASS |
-| **Generative AI** | LLM apps, Gemini API, prompt design | ✅ PASS |
-| **Agentic AI & AI Agents** | Multi-step reasoning, tool design, guardrails | ✅ PASS |
+### 🤖 Test Automation
+<p>
+<img src="https://img.shields.io/badge/Selenium-1F2737?style=for-the-badge&logo=selenium&logoColor=3EA2F8" alt="Selenium">
+<img src="https://img.shields.io/badge/Cypress-1F2737?style=for-the-badge&logo=cypress&logoColor=3EA2F8" alt="Cypress">
+<img src="https://img.shields.io/badge/Appium-1F2737?style=for-the-badge&logo=appium&logoColor=3EA2F8" alt="Appium">
+<img src="https://img.shields.io/badge/Robot_Framework-1F2737?style=for-the-badge&logo=robotframework&logoColor=3EA2F8" alt="Robot Framework">
+<img src="https://img.shields.io/badge/Python-1F2737?style=for-the-badge&logo=python&logoColor=3EA2F8" alt="Python">
+<img src="https://img.shields.io/badge/Java-1F2737?style=for-the-badge&logo=openjdk&logoColor=3EA2F8" alt="Java">
+</p>
 
-`14 tests, 14 passed, 0 failed`
+### 🔌 API & Performance Testing
+<p>
+<img src="https://img.shields.io/badge/Postman-1F2737?style=for-the-badge&logo=postman&logoColor=3EA2F8" alt="Postman">
+<img src="https://img.shields.io/badge/Swagger-1F2737?style=for-the-badge&logo=swagger&logoColor=3EA2F8" alt="Swagger">
+<img src="https://img.shields.io/badge/%F0%9F%94%97_API--first_Apps-1F2737?style=for-the-badge" alt="API-first Apps">
+<img src="https://img.shields.io/badge/JMeter-1F2737?style=for-the-badge&logo=apachejmeter&logoColor=3EA2F8" alt="JMeter">
+<img src="https://img.shields.io/badge/K6-1F2737?style=for-the-badge&logo=k6&logoColor=3EA2F8" alt="K6">
+</p>
+
+### 📋 Test Design & Project Tracking
+<p>
+<img src="https://img.shields.io/badge/%F0%9F%93%9D_Test_Plans-1F2737?style=for-the-badge" alt="Test Plans">
+<img src="https://img.shields.io/badge/%E2%9C%85_Test_Cases-1F2737?style=for-the-badge" alt="Test Cases">
+<img src="https://img.shields.io/badge/%F0%9F%94%81_STLC-1F2737?style=for-the-badge" alt="STLC">
+<img src="https://img.shields.io/badge/%F0%9F%94%84_SDLC-1F2737?style=for-the-badge" alt="SDLC">
+<img src="https://img.shields.io/badge/Jira-1F2737?style=for-the-badge&logo=jira&logoColor=3EA2F8" alt="Jira">
+<img src="https://img.shields.io/badge/%F0%9F%93%8C_Azure_Boards-1F2737?style=for-the-badge" alt="Azure Boards">
+</p>
+
+### 🗄️ Database & Version Control
+<p>
+<img src="https://img.shields.io/badge/%F0%9F%9B%A2%EF%B8%8F_SQL-1F2737?style=for-the-badge" alt="SQL">
+<img src="https://img.shields.io/badge/PostgreSQL-1F2737?style=for-the-badge&logo=postgresql&logoColor=3EA2F8" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/Git-1F2737?style=for-the-badge&logo=git&logoColor=3EA2F8" alt="Git">
+<img src="https://img.shields.io/badge/GitHub-1F2737?style=for-the-badge&logo=github&logoColor=3EA2F8" alt="GitHub">
+<img src="https://img.shields.io/badge/GitLab-1F2737?style=for-the-badge&logo=gitlab&logoColor=3EA2F8" alt="GitLab">
+</p>
+
+### 🧠 AI & LLM
+<p>
+<img src="https://img.shields.io/badge/%E2%9C%A8_Generative_AI-1F2737?style=for-the-badge" alt="Generative AI">
+<img src="https://img.shields.io/badge/Gemini_API-1F2737?style=for-the-badge&logo=googlegemini&logoColor=3EA2F8" alt="Gemini API">
+<img src="https://img.shields.io/badge/%F0%9F%A7%A9_LLM_Fundamentals-1F2737?style=for-the-badge" alt="LLM Fundamentals">
+<img src="https://img.shields.io/badge/%F0%9F%8E%9B%EF%B8%8F_Context_Engineering-1F2737?style=for-the-badge" alt="Context Engineering">
+<img src="https://img.shields.io/badge/%F0%9F%92%AC_Prompt_Design-1F2737?style=for-the-badge" alt="Prompt Design">
+<img src="https://img.shields.io/badge/%F0%9F%94%8D_RAG_%26_Grounding-1F2737?style=for-the-badge" alt="RAG &amp; Grounding">
+<img src="https://img.shields.io/badge/%F0%9F%A7%AA_RAG_Pipeline_Testing-1F2737?style=for-the-badge" alt="RAG Pipeline Testing">
+<img src="https://img.shields.io/badge/%F0%9F%A4%96_AI_Agents-1F2737?style=for-the-badge" alt="AI Agents">
+</p>
 
 ---
 
