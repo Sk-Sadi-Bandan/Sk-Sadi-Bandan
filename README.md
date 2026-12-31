@@ -73,33 +73,92 @@
 
 ---
 
-## Experience
+<h2 align="center">Experience</h2>
 
-### Associate QA Engineer
-**[iFarmer Limited](https://ifarmer.asia/)** | Apr 2025 – present
-
-I plan and run manual and automated tests (Appium, Robot Framework, Python) for a Supply Chain Finance app and an ERP system, and report defects. AI skills: Generative AI, LLM fundamentals, context engineering and AI agents.
-
-### QA Automation Engineer
-**[Spectrum Software & Consulting Limited](https://www.spectrum-bd.com/)** | Oct 2024 – Apr 2025
-
-I tested Supply Chain Finance banking software and its app, writing test plans and cases, running manual and automated tests and improving automation. AI skills: Generative AI, RAG pipeline testing and API-first apps.
-
-### Jr. QA & Automation Engineer
-**[Quality UP Service (QUPS)](https://qups.xyz/)** | Jul 2023 – Sep 2024
-
-I designed test plans and test cases, ran manual and automated tests with Cypress and Selenium (Java and Python), logged defects with developers and improved web and app automation across various projects.
-
-### Executive IT
-**[Embedded System Research Lab, DIU](https://www.facebook.com/diuesl/)** | Jan 2023 – Jun 2023
-
-I looked after the laboratory website as Executive IT and also handled project management and social media management, helping to keep the lab's online presence and its ongoing activities organised and up to date.
-
-### Research Assistant
-**[Embedded System Research Lab, DIU](https://www.facebook.com/diuesl/)** | May 2022 – Dec 2022
-
-I worked on project and thesis work as a Research Assistant at the lab, taking part in patent and publication activities and helping to manage the lab's projects and theses alongside the other research work.
-
+<table>
+<tr>
+<td width="190" align="center" valign="top">
+<h3>🚀</h3>
+<b>Apr 2025 – present</b><br><br>🟢 <b>Current</b>
+</td>
+<td valign="top">
+<h3>Associate QA Engineer</h3>
+🏢 <a href="https://ifarmer.asia/"><b>iFarmer Limited</b></a>
+<ul>
+<li>Plan and run manual and automated tests for a Supply Chain Finance app and an ERP system</li>
+<li>Report defects</li>
+<li>AI skills: Generative AI, LLM fundamentals, context engineering and AI agents</li>
+</ul>
+<p><code>Appium</code> <code>Robot Framework</code> <code>Python</code> <code>Supply Chain Finance</code> <code>ERP</code></p>
+</td>
+</tr>
+<tr>
+<td width="190" align="center" valign="top">
+<h3>🏦</h3>
+<b>Oct 2024 – Apr 2025</b>
+</td>
+<td valign="top">
+<h3>QA Automation Engineer</h3>
+🏢 <a href="https://www.spectrum-bd.com/"><b>Spectrum Software &amp; Consulting Limited</b></a>
+<ul>
+<li>Tested Supply Chain Finance banking software and its app</li>
+<li>Wrote test plans and test cases</li>
+<li>Ran manual and automated tests and improved automation</li>
+<li>AI skills: Generative AI, RAG pipeline testing and API-first apps</li>
+</ul>
+<p><code>Banking Software</code> <code>Manual Testing</code> <code>Automation</code> <code>RAG Testing</code></p>
+</td>
+</tr>
+<tr>
+<td width="190" align="center" valign="top">
+<h3>🧪</h3>
+<b>Jul 2023 – Sep 2024</b>
+</td>
+<td valign="top">
+<h3>Jr. QA &amp; Automation Engineer</h3>
+🏢 <a href="https://qups.xyz/"><b>Quality UP Service (QUPS)</b></a>
+<ul>
+<li>Designed test plans and test cases</li>
+<li>Ran manual and automated tests with Cypress and Selenium</li>
+<li>Logged defects with developers</li>
+<li>Improved web and app automation across various projects</li>
+</ul>
+<p><code>Cypress</code> <code>Selenium</code> <code>Java</code> <code>Python</code></p>
+</td>
+</tr>
+<tr>
+<td width="190" align="center" valign="top">
+<h3>🖥️</h3>
+<b>Jan 2023 – Jun 2023</b>
+</td>
+<td valign="top">
+<h3>Executive IT</h3>
+🏢 <a href="https://www.facebook.com/diuesl/"><b>Embedded System Research Lab, DIU</b></a>
+<ul>
+<li>Looked after the laboratory website</li>
+<li>Handled project management and social media management</li>
+<li>Helped keep the lab's online presence and activities organised and up to date</li>
+</ul>
+<p><code>Website</code> <code>Project Management</code> <code>Social Media</code></p>
+</td>
+</tr>
+<tr>
+<td width="190" align="center" valign="top">
+<h3>🔬</h3>
+<b>May 2022 – Dec 2022</b>
+</td>
+<td valign="top">
+<h3>Research Assistant</h3>
+🏢 <a href="https://www.facebook.com/diuesl/"><b>Embedded System Research Lab, DIU</b></a>
+<ul>
+<li>Worked on project and thesis work</li>
+<li>Took part in patent and publication activities</li>
+<li>Helped manage the lab's projects and theses alongside other research work</li>
+</ul>
+<p><code>Research</code> <code>Thesis</code> <code>Patent</code> <code>Publication</code></p>
+</td>
+</tr>
+</table>
 
 ---
 
