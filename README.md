@@ -340,51 +340,45 @@
 <div align="center">
 <table>
 <tr>
-<td width="50%" align="center" valign="middle">
-<b>📜 ISTQB</b><br>
-<picture><img src="https://img.shields.io/badge/%F0%9F%8F%AB_International_Software_Testing_Qualifications_Board-1F2737?style=flat-square" alt="International Software Testing Qualifications Board"></picture>
+<td width="33%" align="center" valign="middle">
+<sub><b>📜 ISTQB</b></sub><br>
+<sub>International Software Testing Qualifications Board</sub>
 </td>
-<td width="50%" align="center" valign="middle">
-<b>📜 SQA Crash Course</b><br>
-<picture><img src="https://img.shields.io/badge/%F0%9F%8F%AB_Ostad-1F2737?style=flat-square" alt="Ostad"></picture>
+<td width="33%" align="center" valign="middle">
+<sub><b>📜 SQA Crash Course</b></sub><br>
+<sub>Ostad</sub>
 </td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="middle">
-<b>📜 SQA: Introduction &amp; Prospects</b><br>
-<picture><img src="https://img.shields.io/badge/%F0%9F%8F%AB_Ostad-1F2737?style=flat-square" alt="Ostad"></picture>
-</td>
-<td width="50%" align="center" valign="middle">
-<b>📜 CSE Fundamental</b><br>
-<picture><img src="https://img.shields.io/badge/%F0%9F%8F%AB_Phitron-1F2737?style=flat-square" alt="Phitron"></picture>
+<td width="33%" align="center" valign="middle">
+<sub><b>📜 SQA: Introduction &amp; Prospects</b></sub><br>
+<sub>Ostad</sub>
 </td>
 </tr>
 <tr>
-<td width="50%" align="center" valign="middle">
-<b>📜 Introduction to Data Science</b><br>
-<picture><img src="https://img.shields.io/badge/%F0%9F%8F%AB_Cognitive_Class-1F2737?style=flat-square" alt="Cognitive Class"></picture>
+<td width="33%" align="center" valign="middle">
+<sub><b>📜 CSE Fundamental</b></sub><br>
+<sub>Phitron</sub>
 </td>
-<td width="50%" align="center" valign="middle">
-<b>📜 Python for Data Science</b><br>
-<picture><img src="https://img.shields.io/badge/%F0%9F%8F%AB_Cognitive_Class-1F2737?style=flat-square" alt="Cognitive Class"></picture>
+<td width="33%" align="center" valign="middle">
+<sub><b>📜 Introduction to Data Science</b></sub><br>
+<sub>Cognitive Class</sub>
 </td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="middle">
-<b>📜 Thinking in Object Oriented Programming</b><br>
-<picture><img src="https://img.shields.io/badge/%F0%9F%8F%AB_Goedu-1F2737?style=flat-square" alt="Goedu"></picture>
-</td>
-<td width="50%" align="center" valign="middle">
-<b>📜 C Programming Language</b><br>
-<picture><img src="https://img.shields.io/badge/%F0%9F%8F%AB_IKHWAN_Institute-1F2737?style=flat-square" alt="IKHWAN Institute"></picture>
+<td width="33%" align="center" valign="middle">
+<sub><b>📜 Python for Data Science</b></sub><br>
+<sub>Cognitive Class</sub>
 </td>
 </tr>
 <tr>
-<td width="50%" align="center" valign="middle">
-<b>📜 Communication Skill</b><br>
-<picture><img src="https://img.shields.io/badge/%F0%9F%8F%AB_10_Minute_School-1F2737?style=flat-square" alt="10 Minute School"></picture>
+<td width="33%" align="center" valign="middle">
+<sub><b>📜 Thinking in Object Oriented Programming</b></sub><br>
+<sub>Goedu</sub>
 </td>
-<td width="50%" align="center" valign="middle">
+<td width="33%" align="center" valign="middle">
+<sub><b>📜 C Programming Language</b></sub><br>
+<sub>IKHWAN Institute</sub>
+</td>
+<td width="33%" align="center" valign="middle">
+<sub><b>📜 Communication Skill</b></sub><br>
+<sub>10 Minute School</sub>
 </td>
 </tr>
 </table>
@@ -399,15 +393,15 @@
 <tr>
 <td width="33%" align="center" valign="middle">
 <b>🗣️ Bangla</b><br>
-<picture><img src="https://img.shields.io/badge/Native-1F2737?style=flat-square" alt="Native"></picture>
+<picture><img src="https://img.shields.io/badge/Native-1F2737?style=for-the-badge" alt="Native"></picture>
 </td>
 <td width="33%" align="center" valign="middle">
 <b>🗣️ English</b><br>
-<picture><img src="https://img.shields.io/badge/Professional_working_proficiency-1F2737?style=flat-square" alt="Professional working proficiency"></picture>
+<picture><img src="https://img.shields.io/badge/Professional_working_proficiency-1F2737?style=for-the-badge" alt="Professional working proficiency"></picture>
 </td>
 <td width="33%" align="center" valign="middle">
 <b>🗣️ Hindi</b><br>
-<picture><img src="https://img.shields.io/badge/Professional_working_proficiency-1F2737?style=flat-square" alt="Professional working proficiency"></picture>
+<picture><img src="https://img.shields.io/badge/Professional_working_proficiency-1F2737?style=for-the-badge" alt="Professional working proficiency"></picture>
 </td>
 </tr>
 </table>
