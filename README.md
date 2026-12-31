@@ -1,33 +1,209 @@
+<!-- 1. Intro -->
+<div align="center">
+
+# Hi, I'm Sheikh Sadi Bandan
+
+<img src="https://sk-sadi-bandan.github.io/resume.jpg" alt="Sheikh Sadi Bandan" width="240">
+
+### SQA Engineer
+
+</div>
+
+<p align="justify">I am an SQA Engineer with more than three years of experience in manual and automation testing of web and mobile apps. I currently work as an Associate QA Engineer at iFarmer Limited, where I test a Supply Chain Finance application and an ERP system, and earlier held QA automation roles at Spectrum Software & Consulting and Quality UP Service. My skills include Selenium, Cypress, Appium, Robot Framework, Postman, JMeter and K6, along with Generative AI, LLM and RAG testing, and AI agents.</p>
+
 <p align="center">
-<a name="home"></a><a href="#home"><img src="assets/top-1.png" width="13.2%" alt="Sadi" align="top"></a><img src="assets/top-2.png" width="69.9%" alt="" align="top"><a href="cv.pdf"><img src="assets/top-3.png" width="15.3%" alt="Download CV" align="top"></a><img src="assets/top-4.png" width="1.6%" alt="" align="top"><br>
-<a href="#home"><img src="assets/menu-1.png" width="7.8%" alt="Home" align="top"></a><a href="#skills"><img src="assets/menu-2.png" width="7.5%" alt="Skills" align="top"></a><a href="#experience"><img src="assets/menu-3.png" width="11%" alt="Experience" align="top"></a><a href="#projects"><img src="assets/menu-4.png" width="9.85%" alt="Projects" align="top"></a><a href="#publications"><img src="assets/menu-5.png" width="12.4%" alt="Publications" align="top"></a><a href="#education"><img src="assets/menu-6.png" width="10.6%" alt="Education" align="top"></a><a href="#activities"><img src="assets/menu-7.png" width="10.2%" alt="Activities" align="top"></a><a href="#certificates"><img src="assets/menu-8.png" width="12.05%" alt="Certificates" align="top"></a><a href="#resume"><img src="assets/menu-9.png" width="8.45%" alt="Resume" align="top"></a><a href="#contact"><img src="assets/menu-10.png" width="10.15%" alt="Contact" align="top"></a><br>
-<img src="assets/hero.jpg" width="100%" alt="Hi, I am Sheikh Sadi Bandan, SQA Engineer" align="top"><br>
-<a href="mailto:ssbandan313@gmail.com"><img src="assets/buttons-1.jpg" width="17.1%" alt="Hire me" align="top"></a><a href="https://github.com/Sk-Sadi-Bandan"><img src="assets/buttons-2.jpg" width="15.4%" alt="My GitHub" align="top"></a><a href="https://sk-sadi-bandan.github.io/"><img src="assets/buttons-3.jpg" width="15.5%" alt="Portfolio" align="top"></a><img src="assets/buttons-4.jpg" width="52%" alt="" align="top"><br>
-<a href="https://github.com/Sk-Sadi-Bandan"><img src="assets/social-1.jpg" width="6.9%" alt="GitHub" align="top"></a><a href="https://www.linkedin.com/in/sheikhsadibandan"><img src="assets/social-2.jpg" width="5.2%" alt="LinkedIn" align="top"></a><a href="mailto:ssbandan313@gmail.com"><img src="assets/social-3.jpg" width="5.3%" alt="Email" align="top"></a><img src="assets/social-4.jpg" width="82.6%" alt="" align="top"><br>
-<a name="skills"></a><img src="assets/skills.gif" width="100%" alt="Skills: Web Automation, App Automation, API &amp; Microservices Testing, Load Testing, Test Design, Database, Project Tracking, Version Control, LLM Fundamentals, Context Engineering, RAG &amp; Grounding, RAG Pipeline Testing, Generative AI, Agentic AI &amp; AI Agents" align="top"><br>
-<a name="experience"></a><img src="assets/experience-title.png" width="100%" alt="Experience" align="top"><br>
-<a href="https://ifarmer.asia/"><img src="assets/job1.png" width="100%" alt="Associate QA Engineer, iFarmer Limited, Apr 2025 – present" align="top"></a><br>
-<a href="https://www.spectrum-bd.com/"><img src="assets/job2.png" width="100%" alt="QA Automation Engineer, Spectrum Software &amp; Consulting Limited, Oct 2024 – Apr 2025" align="top"></a><br>
-<a href="https://qups.xyz/"><img src="assets/job3.png" width="100%" alt="Jr. QA &amp; Automation Engineer, Quality UP Service (QUPS), Jul 2023 – Sep 2024" align="top"></a><br>
-<a href="https://www.facebook.com/diuesl/"><img src="assets/job4.png" width="100%" alt="Executive IT, Embedded System Research Lab, DIU, Jan 2023 – Jun 2023" align="top"></a><br>
-<a href="https://www.facebook.com/diuesl/"><img src="assets/job5.png" width="100%" alt="Research Assistant, Embedded System Research Lab, DIU, May 2022 – Dec 2022" align="top"></a><br>
-<a name="projects"></a><img src="assets/projects-title.png" width="100%" alt="Projects" align="top"><br>
-<a href="https://qa-mate-ai-assistant-web-applicatio.vercel.app"><img src="assets/project1.png" width="100%" alt="QA Mate" align="top"></a><br>
-<img src="assets/project2.png" width="100%" alt="OrangeHRM QA agent" align="top"><br>
-<img src="assets/project3.png" width="100%" alt="Trello app automation" align="top"><br>
-<img src="assets/project4.png" width="100%" alt="Daraz web and app testing" align="top"><br>
-<img src="assets/project5.png" width="100%" alt="Swag Labs web testing" align="top"><br>
-<img src="assets/project6.png" width="100%" alt="Pickaboo and Shohoz testing" align="top"><br>
-<img src="assets/project7.png" width="100%" alt="API testing" align="top"><br>
-<img src="assets/project8.png" width="100%" alt="Rail Bondhu" align="top"><br>
-<img src="assets/project9.png" width="100%" alt="CRUD operations with Django" align="top"><br>
-<a name="publications"></a><img src="assets/publications.png" width="100%" alt="Publications" align="top"><br>
-<a name="education"></a><img src="assets/education.png" width="100%" alt="Education" align="top"><br>
-<a name="activities"></a><img src="assets/activities.png" width="100%" alt="Activities" align="top"><br>
-<a name="certificates"></a><img src="assets/certificates.png" width="100%" alt="Certificates" align="top"><br>
-<a name="languages"></a><img src="assets/languages.png" width="100%" alt="Languages" align="top"><br>
-<a name="resume"></a><a href="cv.pdf"><img src="assets/resume.jpg" width="100%" alt="Resume: view or download the CV" align="top"></a><br>
-<a name="contact"></a><img src="assets/contact-title.png" width="100%" alt="Get in touch" align="top"><br>
-<a href="mailto:ssbandan313@gmail.com"><img src="assets/contact-1.png" width="33.85%" alt="Email ssbandan313@gmail.com" align="top"></a><a href="https://github.com/Sk-Sadi-Bandan"><img src="assets/contact-2.png" width="32.3%" alt="GitHub" align="top"></a><a href="https://www.linkedin.com/in/sheikhsadibandan"><img src="assets/contact-3.png" width="33.85%" alt="LinkedIn" align="top"></a><br>
-<img src="assets/contact-end.png" width="100%" alt="Dhaka, Bangladesh" align="top"><br>
+<a href="mailto:ssbandan313@gmail.com"><img src="https://img.shields.io/badge/Hire_me-3EA2F8?style=for-the-badge&logo=gmail&logoColor=white" alt="Hire me"></a>
+<a href="https://github.com/Sk-Sadi-Bandan"><img src="https://img.shields.io/badge/My_GitHub-0D111B?style=for-the-badge&logo=github&logoColor=white" alt="My GitHub"></a>
+<a href="https://sk-sadi-bandan.github.io/"><img src="https://img.shields.io/badge/Portfolio-0D111B?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
 </p>
+
+---
+
+## Skills
+
+| Skill | Tools and topics | Result |
+|---|---|:---:|
+| **Web Automation** | Selenium (Java, Python), Cypress | ✅ PASS |
+| **App Automation** | Appium, Robot Framework, Python | ✅ PASS |
+| **API & Microservices Testing** | Postman, Swagger, API-first apps | ✅ PASS |
+| **Load Testing** | JMeter, K6 | ✅ PASS |
+| **Test Design** | Test plans, test cases, STLC, SDLC | ✅ PASS |
+| **Database** | SQL, PostgreSQL | ✅ PASS |
+| **Project Tracking** | Jira, GitLab, Azure Boards | ✅ PASS |
+| **Version Control** | Git, GitLab, GitHub | ✅ PASS |
+| **LLM Fundamentals** | Tokenization, top-k/top-p, embeddings | ✅ PASS |
+| **Context Engineering** | Token economics, routing, prompts, memory | ✅ PASS |
+| **RAG & Grounding** | Vector search, custom retrieval, reranking | ✅ PASS |
+| **RAG Pipeline Testing** | Ingestion, retrieval, answer relevance | ✅ PASS |
+| **Generative AI** | LLM apps, Gemini API, prompt design | ✅ PASS |
+| **Agentic AI & AI Agents** | Multi-step reasoning, tool design, guardrails | ✅ PASS |
+
+`14 tests, 14 passed, 0 failed`
+
+---
+
+## Experience
+
+### Associate QA Engineer
+**[iFarmer Limited](https://ifarmer.asia/)** | Apr 2025 – present
+
+I plan and run manual and automated tests (Appium, Robot Framework, Python) for a Supply Chain Finance app and an ERP system, and report defects. AI skills: Generative AI, LLM fundamentals, context engineering and AI agents.
+
+### QA Automation Engineer
+**[Spectrum Software & Consulting Limited](https://www.spectrum-bd.com/)** | Oct 2024 – Apr 2025
+
+I tested Supply Chain Finance banking software and its app, writing test plans and cases, running manual and automated tests and improving automation. AI skills: Generative AI, RAG pipeline testing and API-first apps.
+
+### Jr. QA & Automation Engineer
+**[Quality UP Service (QUPS)](https://qups.xyz/)** | Jul 2023 – Sep 2024
+
+I designed test plans and test cases, ran manual and automated tests with Cypress and Selenium (Java and Python), logged defects with developers and improved web and app automation across various projects.
+
+### Executive IT
+**[Embedded System Research Lab, DIU](https://www.facebook.com/diuesl/)** | Jan 2023 – Jun 2023
+
+I looked after the laboratory website as Executive IT and also handled project management and social media management, helping to keep the lab's online presence and its ongoing activities organised and up to date.
+
+### Research Assistant
+**[Embedded System Research Lab, DIU](https://www.facebook.com/diuesl/)** | May 2022 – Dec 2022
+
+I worked on project and thesis work as a Research Assistant at the lab, taking part in patent and publication activities and helping to manage the lab's projects and theses alongside the other research work.
+
+
+---
+
+## Projects
+
+### QA Mate | [Live app](https://qa-mate-ai-assistant-web-applicatio.vercel.app)
+An AI assistant for manual QA engineers that writes test cases, bug reports and checklists, reviews screenshots and tracks test runs. A password is needed to use it.
+
+**Tools:** Next.js, React, Gemini API, Cloudflare Workers AI, Vercel
+
+### OrangeHRM QA agent
+An in-progress QA agent for the OrangeHRM demo on web and Android, built to check the Login, PIM, Leave and Attendance modules, with Leave as the main test.
+
+**Tools:** Maestro CLI, Android
+
+### Trello app automation
+Mobile test automation for the Trello application with Robot Framework and Appium, writing user actions as readable, keyword-driven test cases that can be re-run.
+
+**Tools:** Robot Framework, Appium
+
+### Daraz web and app testing
+Test cases and automated tests for the Daraz e-commerce website and mobile app, using Selenium with Java and Python to check how important user flows behave.
+
+**Tools:** Selenium (Java, Python)
+
+### Swag Labs web testing
+Test case writing and web automation for the Swag Labs demo store using the Cypress framework, checking the site the way a shopper would move through it.
+
+**Tools:** Cypress
+
+### Pickaboo and Shohoz testing
+Quality assurance work on the Pickaboo and Shohoz websites, combining manual testing with automated testing to find problems and confirm expected behaviour.
+
+**Tools:** Manual, automation
+
+### API testing
+API testing with Postman against practice services including Swagger, Reqres and HTTPBin, sending requests and checking that the responses are what is expected.
+
+**Tools:** Postman
+
+### Rail Bondhu
+A software development project built with HTML, CSS and JavaScript for the interface, PHP for the application logic, and MySQL queries for working with data.
+
+**Tools:** PHP, MySQL, JavaScript, HTML, CSS
+
+### CRUD operations with Django
+A Python and Django project where users can create, read, update and delete records, adding items with their descriptions and editing or removing them later.
+
+**Tools:** Python, Django
+
+
+---
+
+## Publications
+
+- **A Deep Learning Approach for Bengali News Headline Categorization**<br>14th International Conference on Computing Communication and Networking Technologies (ICCCNT), 2023
+- **A Comparative Study for Measuring the Quality of Dhaka City Transportation System: Survey Based**<br>International Conference for Advancement in Technology (ICONAT), 2023
+- **Enhancing Sentiment Analysis using Machine Learning Predictive Models to Analyze Social Media Reviews on Junk Food**<br>13th International Conference on Computing Communication and Networking Technologies (ICCCNT), 2022
+- **State of Survey: Advancement of Knowledge Environmental Sustainability in Practicing Administrative Apps**<br>13th International Conference on Computing Communication and Networking Technologies (ICCCNT), 2022
+
+---
+
+## Education
+
+| Degree | Institution | Years |
+|---|---|---|
+| **BSc in Computer Science and Engineering** | Daffodil International University, Dhaka | 2020 – 2023 |
+| **Higher Secondary Certificate** | Hazi Asmat Government College, Bhairab | 2017 – 2019 |
+| **Secondary School Certificate** | Ashuganj Tap Bidyut Kendra High School | 2015 – 2017 |
+
+---
+
+## Activities
+
+| Role | Organisation | Period |
+|---|---|---|
+| **President** | DIU Embedded System Research Lab | Oct 2022 – Apr 2023 |
+| **General Secretary** | DIU Embedded System Research Lab | Mar 2022 – Oct 2022 |
+| **Cadet Lance Corporal** | Bangladesh National Cadet Corps | Mar 2020 – Jun 2023 |
+| **Executive** | DIU Robotics Club | Jan 2021 – Feb 2022 |
+
+---
+
+## Certificates
+
+| Certificate | Issued by |
+|---|---|
+| **ISTQB** | International Software Testing Qualifications Board |
+| **SQA Crash Course** | Ostad |
+| **SQA: Introduction & Prospects** | Ostad |
+| **CSE Fundamental** | Phitron |
+| **Introduction to Data Science** | Cognitive Class |
+| **Python for Data Science** | Cognitive Class |
+| **Thinking in Object Oriented Programming** | Goedu |
+| **C Programming Language** | IKHWAN Institute |
+| **Communication Skill** | 10 Minute School |
+
+---
+
+## Languages
+
+| Language | Level |
+|---|---|
+| **Bangla** | Native |
+| **English** | Professional working proficiency |
+| **Hindi** | Professional working proficiency |
+
+---
+
+## Resume
+
+**A closer look at my experience.**
+
+Explore my professional background, technical skills, education and selected project experience through my professional CV. I am also building a QA agent and growing my AI agent testing skills.
+
+- **Focus:** QA Automation & AI Agents
+- **Experience:** Web, App, API & ERP
+
+<p align="center">
+<a href="cv.pdf"><img src="https://img.shields.io/badge/View_Resume-3EA2F8?style=for-the-badge" alt="View Resume"></a>
+<a href="https://github.com/Sk-Sadi-Bandan/Sk-Sadi-Bandan/raw/main/cv.pdf"><img src="https://img.shields.io/badge/Download_CV-0D111B?style=for-the-badge" alt="Download CV"></a>
+</p>
+
+---
+
+## Get in touch
+
+<div align="center">
+
+Building AI products or need QA and test work? Let's talk about manual and automation testing for web and mobile apps, plus testing LLM features, RAG pipelines and AI agents.
+
+<a href="mailto:ssbandan313@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://github.com/Sk-Sadi-Bandan"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://www.linkedin.com/in/sheikhsadibandan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+
+ssbandan313@gmail.com<br>Dhaka, Bangladesh
+
+</div>
