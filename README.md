@@ -77,85 +77,78 @@
 
 <table>
 <tr>
-<td width="190" align="center" valign="top">
-<h3>🚀</h3>
-<b>Apr 2025 – present</b><br><br>🟢 <b>Current</b>
-</td>
 <td valign="top">
-<h3>Associate QA Engineer</h3>
-🏢 <a href="https://ifarmer.asia/"><b>iFarmer Limited</b></a>
-<ul>
-<li>Plan and run manual and automated tests for a Supply Chain Finance app and an ERP system</li>
-<li>Report defects</li>
-<li>AI skills: Generative AI, LLM fundamentals, context engineering and AI agents</li>
-</ul>
-<p><code>Appium</code> <code>Robot Framework</code> <code>Python</code> <code>Supply Chain Finance</code> <code>ERP</code></p>
+<b>🚀 Associate QA Engineer</b><br>
+<a href="https://ifarmer.asia/">iFarmer Limited</a><br>
+<sub>🗓️ Apr 2025 – present · 🟢 <b>Current</b></sub><br>
+Manual and automated testing of a Supply Chain Finance app and an ERP system, with defect reporting.
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/Appium-1F2737?style=flat-square&logo=appium&logoColor=3EA2F8" alt="Appium"></picture>
+<picture><img src="https://img.shields.io/badge/Robot_Framework-1F2737?style=flat-square&logo=robotframework&logoColor=3EA2F8" alt="Robot Framework"></picture>
+<picture><img src="https://img.shields.io/badge/Python-1F2737?style=flat-square&logo=python&logoColor=3EA2F8" alt="Python"></picture>
+<picture><img src="https://img.shields.io/badge/%F0%9F%8F%A2_ERP_Testing-1F2737?style=flat-square" alt="ERP Testing"></picture>
+<picture><img src="https://img.shields.io/badge/%E2%9C%A8_Generative_AI-1F2737?style=flat-square" alt="Generative AI"></picture>
+<picture><img src="https://img.shields.io/badge/%F0%9F%A7%A9_LLM-1F2737?style=flat-square" alt="LLM"></picture>
+<picture><img src="https://img.shields.io/badge/%F0%9F%8E%9B%EF%B8%8F_Context_Engineering-1F2737?style=flat-square" alt="Context Engineering"></picture>
+<picture><img src="https://img.shields.io/badge/%F0%9F%A4%96_AI_Agents-1F2737?style=flat-square" alt="AI Agents"></picture>
 </td>
 </tr>
 <tr>
-<td width="190" align="center" valign="top">
-<h3>🏦</h3>
-<b>Oct 2024 – Apr 2025</b>
-</td>
 <td valign="top">
-<h3>QA Automation Engineer</h3>
-🏢 <a href="https://www.spectrum-bd.com/"><b>Spectrum Software &amp; Consulting Limited</b></a>
-<ul>
-<li>Tested Supply Chain Finance banking software and its app</li>
-<li>Wrote test plans and test cases</li>
-<li>Ran manual and automated tests and improved automation</li>
-<li>AI skills: Generative AI, RAG pipeline testing and API-first apps</li>
-</ul>
-<p><code>Banking Software</code> <code>Manual Testing</code> <code>Automation</code> <code>RAG Testing</code></p>
+<b>🏦 QA Automation Engineer</b><br>
+<a href="https://www.spectrum-bd.com/">Spectrum Software &amp; Consulting Limited</a><br>
+<sub>🗓️ Oct 2024 – Apr 2025</sub><br>
+Tested Supply Chain Finance banking software and its app: test plans, test cases, manual and automated runs.
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/%F0%9F%93%9D_Test_Plans-1F2737?style=flat-square" alt="Test Plans"></picture>
+<picture><img src="https://img.shields.io/badge/%E2%9C%85_Test_Cases-1F2737?style=flat-square" alt="Test Cases"></picture>
+<picture><img src="https://img.shields.io/badge/%E2%9A%99%EF%B8%8F_Automation-1F2737?style=flat-square" alt="Automation"></picture>
+<picture><img src="https://img.shields.io/badge/%E2%9C%A8_Generative_AI-1F2737?style=flat-square" alt="Generative AI"></picture>
+<picture><img src="https://img.shields.io/badge/%F0%9F%A7%AA_RAG_Pipeline_Testing-1F2737?style=flat-square" alt="RAG Pipeline Testing"></picture>
+<picture><img src="https://img.shields.io/badge/%F0%9F%94%97_API--first_Apps-1F2737?style=flat-square" alt="API-first Apps"></picture>
 </td>
 </tr>
 <tr>
-<td width="190" align="center" valign="top">
-<h3>🧪</h3>
-<b>Jul 2023 – Sep 2024</b>
-</td>
 <td valign="top">
-<h3>Jr. QA &amp; Automation Engineer</h3>
-🏢 <a href="https://qups.xyz/"><b>Quality UP Service (QUPS)</b></a>
-<ul>
-<li>Designed test plans and test cases</li>
-<li>Ran manual and automated tests with Cypress and Selenium</li>
-<li>Logged defects with developers</li>
-<li>Improved web and app automation across various projects</li>
-</ul>
-<p><code>Cypress</code> <code>Selenium</code> <code>Java</code> <code>Python</code></p>
+<b>🧪 Jr. QA &amp; Automation Engineer</b><br>
+<a href="https://qups.xyz/">Quality UP Service (QUPS)</a><br>
+<sub>🗓️ Jul 2023 – Sep 2024</sub><br>
+Designed test cases, ran manual and automated web and app tests, and logged defects with developers.
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/Cypress-1F2737?style=flat-square&logo=cypress&logoColor=3EA2F8" alt="Cypress"></picture>
+<picture><img src="https://img.shields.io/badge/Selenium-1F2737?style=flat-square&logo=selenium&logoColor=3EA2F8" alt="Selenium"></picture>
+<picture><img src="https://img.shields.io/badge/Java-1F2737?style=flat-square&logo=openjdk&logoColor=3EA2F8" alt="Java"></picture>
+<picture><img src="https://img.shields.io/badge/Python-1F2737?style=flat-square&logo=python&logoColor=3EA2F8" alt="Python"></picture>
 </td>
 </tr>
 <tr>
-<td width="190" align="center" valign="top">
-<h3>🖥️</h3>
-<b>Jan 2023 – Jun 2023</b>
-</td>
 <td valign="top">
-<h3>Executive IT</h3>
-🏢 <a href="https://www.facebook.com/diuesl/"><b>Embedded System Research Lab, DIU</b></a>
-<ul>
-<li>Looked after the laboratory website</li>
-<li>Handled project management and social media management</li>
-<li>Helped keep the lab's online presence and activities organised and up to date</li>
-</ul>
-<p><code>Website</code> <code>Project Management</code> <code>Social Media</code></p>
+<b>🖥️ Executive IT</b><br>
+<a href="https://www.facebook.com/diuesl/">Embedded System Research Lab, DIU</a><br>
+<sub>🗓️ Jan 2023 – Jun 2023</sub><br>
+Looked after the lab website, project management and social media.
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/%F0%9F%8C%90_Website-1F2737?style=flat-square" alt="Website"></picture>
+<picture><img src="https://img.shields.io/badge/%F0%9F%93%8B_Project_Management-1F2737?style=flat-square" alt="Project Management"></picture>
+<picture><img src="https://img.shields.io/badge/%F0%9F%93%A3_Social_Media-1F2737?style=flat-square" alt="Social Media"></picture>
 </td>
 </tr>
 <tr>
-<td width="190" align="center" valign="top">
-<h3>🔬</h3>
-<b>May 2022 – Dec 2022</b>
-</td>
 <td valign="top">
-<h3>Research Assistant</h3>
-🏢 <a href="https://www.facebook.com/diuesl/"><b>Embedded System Research Lab, DIU</b></a>
-<ul>
-<li>Worked on project and thesis work</li>
-<li>Took part in patent and publication activities</li>
-<li>Helped manage the lab's projects and theses alongside other research work</li>
-</ul>
-<p><code>Research</code> <code>Thesis</code> <code>Patent</code> <code>Publication</code></p>
+<b>🔬 Research Assistant</b><br>
+<a href="https://www.facebook.com/diuesl/">Embedded System Research Lab, DIU</a><br>
+<sub>🗓️ May 2022 – Dec 2022</sub><br>
+Project and thesis work, patent and publication activities.
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/%F0%9F%94%8E_Research-1F2737?style=flat-square" alt="Research"></picture>
+<picture><img src="https://img.shields.io/badge/%F0%9F%93%98_Thesis-1F2737?style=flat-square" alt="Thesis"></picture>
+<picture><img src="https://img.shields.io/badge/%F0%9F%92%A1_Patent-1F2737?style=flat-square" alt="Patent"></picture>
+<picture><img src="https://img.shields.io/badge/%F0%9F%93%84_Publication-1F2737?style=flat-square" alt="Publication"></picture>
 </td>
 </tr>
 </table>
@@ -218,16 +211,6 @@ A Python and Django project where users can create, read, update and delete reco
 - **A Comparative Study for Measuring the Quality of Dhaka City Transportation System: Survey Based**<br>International Conference for Advancement in Technology (ICONAT), 2023
 - **Enhancing Sentiment Analysis using Machine Learning Predictive Models to Analyze Social Media Reviews on Junk Food**<br>13th International Conference on Computing Communication and Networking Technologies (ICCCNT), 2022
 - **State of Survey: Advancement of Knowledge Environmental Sustainability in Practicing Administrative Apps**<br>13th International Conference on Computing Communication and Networking Technologies (ICCCNT), 2022
-
----
-
-## Education
-
-| Degree | Institution | Years |
-|---|---|---|
-| **BSc in Computer Science and Engineering** | Daffodil International University, Dhaka | 2020 – 2023 |
-| **Higher Secondary Certificate** | Hazi Asmat Government College, Bhairab | 2017 – 2019 |
-| **Secondary School Certificate** | Ashuganj Tap Bidyut Kendra High School | 2015 – 2017 |
 
 ---
 
