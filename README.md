@@ -77,9 +77,8 @@
 
 <table>
 <tr>
-<td valign="top">
-<b>🚀 Associate QA Engineer</b><br>
-<a href="https://ifarmer.asia/">iFarmer Limited</a><br>
+<td width="560" valign="middle">
+<b>🚀 Associate QA Engineer</b> | <a href="https://ifarmer.asia/">iFarmer Limited</a><br>
 <sub>🗓️ Apr 2025 – present · 🟢 <b>Current</b></sub><br>
 Manual and automated testing of a Supply Chain Finance app and an ERP system, with defect reporting.
 </td>
@@ -95,9 +94,8 @@ Manual and automated testing of a Supply Chain Finance app and an ERP system, wi
 </td>
 </tr>
 <tr>
-<td valign="top">
-<b>🏦 QA Automation Engineer</b><br>
-<a href="https://www.spectrum-bd.com/">Spectrum Software &amp; Consulting Limited</a><br>
+<td width="560" valign="middle">
+<b>🏦 QA Automation Engineer</b> | <a href="https://www.spectrum-bd.com/">Spectrum Software &amp; Consulting Limited</a><br>
 <sub>🗓️ Oct 2024 – Apr 2025</sub><br>
 Tested Supply Chain Finance banking software and its app: test plans, test cases, manual and automated runs.
 </td>
@@ -111,9 +109,8 @@ Tested Supply Chain Finance banking software and its app: test plans, test cases
 </td>
 </tr>
 <tr>
-<td valign="top">
-<b>🧪 Jr. QA &amp; Automation Engineer</b><br>
-<a href="https://qups.xyz/">Quality UP Service (QUPS)</a><br>
+<td width="560" valign="middle">
+<b>🧪 Jr. QA &amp; Automation Engineer</b> | <a href="https://qups.xyz/">Quality UP Service (QUPS)</a><br>
 <sub>🗓️ Jul 2023 – Sep 2024</sub><br>
 Designed test cases, ran manual and automated web and app tests, and logged defects with developers.
 </td>
@@ -125,9 +122,8 @@ Designed test cases, ran manual and automated web and app tests, and logged defe
 </td>
 </tr>
 <tr>
-<td valign="top">
-<b>🖥️ Executive IT</b><br>
-<a href="https://www.facebook.com/diuesl/">Embedded System Research Lab, DIU</a><br>
+<td width="560" valign="middle">
+<b>🖥️ Executive IT</b> | <a href="https://www.facebook.com/diuesl/">Embedded System Research Lab, DIU</a><br>
 <sub>🗓️ Jan 2023 – Jun 2023</sub><br>
 Looked after the lab website, project management and social media.
 </td>
@@ -138,9 +134,8 @@ Looked after the lab website, project management and social media.
 </td>
 </tr>
 <tr>
-<td valign="top">
-<b>🔬 Research Assistant</b><br>
-<a href="https://www.facebook.com/diuesl/">Embedded System Research Lab, DIU</a><br>
+<td width="560" valign="middle">
+<b>🔬 Research Assistant</b> | <a href="https://www.facebook.com/diuesl/">Embedded System Research Lab, DIU</a><br>
 <sub>🗓️ May 2022 – Dec 2022</sub><br>
 Project and thesis work, patent and publication activities.
 </td>
@@ -155,115 +150,320 @@ Project and thesis work, patent and publication activities.
 
 ---
 
-## Projects
+<h2 align="center">Projects</h2>
 
-### QA Mate | [Live app](https://qa-mate-ai-assistant-web-applicatio.vercel.app)
-An AI assistant for manual QA engineers that writes test cases, bug reports and checklists, reviews screenshots and tracks test runs. A password is needed to use it.
-
-**Tools:** Next.js, React, Gemini API, Cloudflare Workers AI, Vercel
-
-### OrangeHRM QA agent
-An in-progress QA agent for the OrangeHRM demo on web and Android, built to check the Login, PIM, Leave and Attendance modules, with Leave as the main test.
-
-**Tools:** Maestro CLI, Android
-
-### Trello app automation
-Mobile test automation for the Trello application with Robot Framework and Appium, writing user actions as readable, keyword-driven test cases that can be re-run.
-
-**Tools:** Robot Framework, Appium
-
-### Daraz web and app testing
-Test cases and automated tests for the Daraz e-commerce website and mobile app, using Selenium with Java and Python to check how important user flows behave.
-
-**Tools:** Selenium (Java, Python)
-
-### Swag Labs web testing
-Test case writing and web automation for the Swag Labs demo store using the Cypress framework, checking the site the way a shopper would move through it.
-
-**Tools:** Cypress
-
-### Pickaboo and Shohoz testing
-Quality assurance work on the Pickaboo and Shohoz websites, combining manual testing with automated testing to find problems and confirm expected behaviour.
-
-**Tools:** Manual, automation
-
-### API testing
-API testing with Postman against practice services including Swagger, Reqres and HTTPBin, sending requests and checking that the responses are what is expected.
-
-**Tools:** Postman
-
-### Rail Bondhu
-A software development project built with HTML, CSS and JavaScript for the interface, PHP for the application logic, and MySQL queries for working with data.
-
-**Tools:** PHP, MySQL, JavaScript, HTML, CSS
-
-### CRUD operations with Django
-A Python and Django project where users can create, read, update and delete records, adding items with their descriptions and editing or removing them later.
-
-**Tools:** Python, Django
-
+<table>
+<tr>
+<td width="560" valign="middle">
+<b>🤖 QA Mate</b> | <a href="https://qa-mate-ai-assistant-web-applicatio.vercel.app">Live app</a><br>
+AI assistant for manual QA engineers: test cases, bug reports, checklists, screenshot review and test run tracking. Needs a password.
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/Next.js-1F2737?style=flat-square&logo=nextdotjs&logoColor=3EA2F8" alt="Next.js"></picture>
+<picture><img src="https://img.shields.io/badge/React-1F2737?style=flat-square&logo=react&logoColor=3EA2F8" alt="React"></picture>
+<picture><img src="https://img.shields.io/badge/Gemini_API-1F2737?style=flat-square&logo=googlegemini&logoColor=3EA2F8" alt="Gemini API"></picture>
+<picture><img src="https://img.shields.io/badge/Cloudflare_Workers_AI-1F2737?style=flat-square&logo=cloudflare&logoColor=3EA2F8" alt="Cloudflare Workers AI"></picture>
+<picture><img src="https://img.shields.io/badge/Vercel-1F2737?style=flat-square&logo=vercel&logoColor=3EA2F8" alt="Vercel"></picture>
+</td>
+</tr>
+<tr>
+<td width="560" valign="middle">
+<b>🍊 OrangeHRM QA agent</b> | In progress<br>
+QA agent for the OrangeHRM demo on web and Android: Login, PIM, Leave and Attendance, with Leave as the main test.
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/%F0%9F%8E%BC_Maestro_CLI-1F2737?style=flat-square" alt="Maestro CLI"></picture>
+<picture><img src="https://img.shields.io/badge/Android-1F2737?style=flat-square&logo=android&logoColor=3EA2F8" alt="Android"></picture>
+</td>
+</tr>
+<tr>
+<td width="560" valign="middle">
+<b>📱 Trello app automation</b><br>
+Mobile test automation with readable, keyword-driven test cases that can be re-run.
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/Robot_Framework-1F2737?style=flat-square&logo=robotframework&logoColor=3EA2F8" alt="Robot Framework"></picture>
+<picture><img src="https://img.shields.io/badge/Appium-1F2737?style=flat-square&logo=appium&logoColor=3EA2F8" alt="Appium"></picture>
+</td>
+</tr>
+<tr>
+<td width="560" valign="middle">
+<b>🛒 Daraz web and app testing</b><br>
+Test cases and automated tests for the Daraz e-commerce website and mobile app.
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/Selenium-1F2737?style=flat-square&logo=selenium&logoColor=3EA2F8" alt="Selenium"></picture>
+<picture><img src="https://img.shields.io/badge/Java-1F2737?style=flat-square&logo=openjdk&logoColor=3EA2F8" alt="Java"></picture>
+<picture><img src="https://img.shields.io/badge/Python-1F2737?style=flat-square&logo=python&logoColor=3EA2F8" alt="Python"></picture>
+</td>
+</tr>
+<tr>
+<td width="560" valign="middle">
+<b>👕 Swag Labs web testing</b><br>
+Test case writing and web automation for the Swag Labs demo store.
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/Cypress-1F2737?style=flat-square&logo=cypress&logoColor=3EA2F8" alt="Cypress"></picture>
+</td>
+</tr>
+<tr>
+<td width="560" valign="middle">
+<b>🎫 Pickaboo and Shohoz testing</b><br>
+Manual and automated testing of both websites to find problems and confirm expected behaviour.
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/%F0%9F%96%B1%EF%B8%8F_Manual_Testing-1F2737?style=flat-square" alt="Manual Testing"></picture>
+<picture><img src="https://img.shields.io/badge/%E2%9A%99%EF%B8%8F_Automation-1F2737?style=flat-square" alt="Automation"></picture>
+</td>
+</tr>
+<tr>
+<td width="560" valign="middle">
+<b>🔌 API testing</b><br>
+Testing the Swagger, Reqres and HTTPBin practice services and checking their responses.
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/Postman-1F2737?style=flat-square&logo=postman&logoColor=3EA2F8" alt="Postman"></picture>
+<picture><img src="https://img.shields.io/badge/Swagger-1F2737?style=flat-square&logo=swagger&logoColor=3EA2F8" alt="Swagger"></picture>
+</td>
+</tr>
+<tr>
+<td width="560" valign="middle">
+<b>🚆 Rail Bondhu</b><br>
+Software development project with an HTML, CSS and JavaScript interface, PHP logic and MySQL queries.
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/PHP-1F2737?style=flat-square&logo=php&logoColor=3EA2F8" alt="PHP"></picture>
+<picture><img src="https://img.shields.io/badge/MySQL-1F2737?style=flat-square&logo=mysql&logoColor=3EA2F8" alt="MySQL"></picture>
+<picture><img src="https://img.shields.io/badge/JavaScript-1F2737?style=flat-square&logo=javascript&logoColor=3EA2F8" alt="JavaScript"></picture>
+<picture><img src="https://img.shields.io/badge/HTML-1F2737?style=flat-square&logo=html5&logoColor=3EA2F8" alt="HTML"></picture>
+<picture><img src="https://img.shields.io/badge/CSS-1F2737?style=flat-square&logo=css&logoColor=3EA2F8" alt="CSS"></picture>
+</td>
+</tr>
+<tr>
+<td width="560" valign="middle">
+<b>🗂️ CRUD operations with Django</b><br>
+Create, read, update and delete items and their descriptions.
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/Python-1F2737?style=flat-square&logo=python&logoColor=3EA2F8" alt="Python"></picture>
+<picture><img src="https://img.shields.io/badge/Django-1F2737?style=flat-square&logo=django&logoColor=3EA2F8" alt="Django"></picture>
+</td>
+</tr>
+</table>
 
 ---
 
-## Publications
+<h2 align="center">Publications</h2>
 
-- **A Deep Learning Approach for Bengali News Headline Categorization**<br>14th International Conference on Computing Communication and Networking Technologies (ICCCNT), 2023
-- **A Comparative Study for Measuring the Quality of Dhaka City Transportation System: Survey Based**<br>International Conference for Advancement in Technology (ICONAT), 2023
-- **Enhancing Sentiment Analysis using Machine Learning Predictive Models to Analyze Social Media Reviews on Junk Food**<br>13th International Conference on Computing Communication and Networking Technologies (ICCCNT), 2022
-- **State of Survey: Advancement of Knowledge Environmental Sustainability in Practicing Administrative Apps**<br>13th International Conference on Computing Communication and Networking Technologies (ICCCNT), 2022
+<table>
+<tr>
+<td width="560" valign="middle">
+<b>📄 A Deep Learning Approach for Bengali News Headline Categorization</b><br>
+<sub>14th International Conference on Computing Communication and Networking Technologies</sub>
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/%F0%9F%8E%93_ICCCNT-1F2737?style=flat-square" alt="ICCCNT"></picture>
+<picture><img src="https://img.shields.io/badge/%F0%9F%97%93%EF%B8%8F_2023-1F2737?style=flat-square" alt="2023"></picture>
+</td>
+</tr>
+<tr>
+<td width="560" valign="middle">
+<b>📄 A Comparative Study for Measuring the Quality of Dhaka City Transportation System: Survey Based</b><br>
+<sub>International Conference for Advancement in Technology</sub>
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/%F0%9F%8E%93_ICONAT-1F2737?style=flat-square" alt="ICONAT"></picture>
+<picture><img src="https://img.shields.io/badge/%F0%9F%97%93%EF%B8%8F_2023-1F2737?style=flat-square" alt="2023"></picture>
+</td>
+</tr>
+<tr>
+<td width="560" valign="middle">
+<b>📄 Enhancing Sentiment Analysis using Machine Learning Predictive Models to Analyze Social Media Reviews on Junk Food</b><br>
+<sub>13th International Conference on Computing Communication and Networking Technologies</sub>
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/%F0%9F%8E%93_ICCCNT-1F2737?style=flat-square" alt="ICCCNT"></picture>
+<picture><img src="https://img.shields.io/badge/%F0%9F%97%93%EF%B8%8F_2022-1F2737?style=flat-square" alt="2022"></picture>
+</td>
+</tr>
+<tr>
+<td width="560" valign="middle">
+<b>📄 State of Survey: Advancement of Knowledge Environmental Sustainability in Practicing Administrative Apps</b><br>
+<sub>13th International Conference on Computing Communication and Networking Technologies</sub>
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/%F0%9F%8E%93_ICCCNT-1F2737?style=flat-square" alt="ICCCNT"></picture>
+<picture><img src="https://img.shields.io/badge/%F0%9F%97%93%EF%B8%8F_2022-1F2737?style=flat-square" alt="2022"></picture>
+</td>
+</tr>
+</table>
 
 ---
 
-## Activities
+<h2 align="center">Activities</h2>
 
-| Role | Organisation | Period |
-|---|---|---|
-| **President** | DIU Embedded System Research Lab | Oct 2022 – Apr 2023 |
-| **General Secretary** | DIU Embedded System Research Lab | Mar 2022 – Oct 2022 |
-| **Cadet Lance Corporal** | Bangladesh National Cadet Corps | Mar 2020 – Jun 2023 |
-| **Executive** | DIU Robotics Club | Jan 2021 – Feb 2022 |
+<table>
+<tr>
+<td width="560" valign="middle">
+<b>👑 President</b> | DIU Embedded System Research Lab
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/%F0%9F%97%93%EF%B8%8F_Oct_2022_%E2%80%93_Apr_2023-1F2737?style=flat-square" alt="Oct 2022 – Apr 2023"></picture>
+</td>
+</tr>
+<tr>
+<td width="560" valign="middle">
+<b>📝 General Secretary</b> | DIU Embedded System Research Lab
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/%F0%9F%97%93%EF%B8%8F_Mar_2022_%E2%80%93_Oct_2022-1F2737?style=flat-square" alt="Mar 2022 – Oct 2022"></picture>
+</td>
+</tr>
+<tr>
+<td width="560" valign="middle">
+<b>🎖️ Cadet Lance Corporal</b> | Bangladesh National Cadet Corps
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/%F0%9F%97%93%EF%B8%8F_Mar_2020_%E2%80%93_Jun_2023-1F2737?style=flat-square" alt="Mar 2020 – Jun 2023"></picture>
+</td>
+</tr>
+<tr>
+<td width="560" valign="middle">
+<b>⚙️ Executive</b> | DIU Robotics Club
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/%F0%9F%97%93%EF%B8%8F_Jan_2021_%E2%80%93_Feb_2022-1F2737?style=flat-square" alt="Jan 2021 – Feb 2022"></picture>
+</td>
+</tr>
+</table>
 
 ---
 
-## Certificates
+<h2 align="center">Certificates</h2>
 
-| Certificate | Issued by |
-|---|---|
-| **ISTQB** | International Software Testing Qualifications Board |
-| **SQA Crash Course** | Ostad |
-| **SQA: Introduction & Prospects** | Ostad |
-| **CSE Fundamental** | Phitron |
-| **Introduction to Data Science** | Cognitive Class |
-| **Python for Data Science** | Cognitive Class |
-| **Thinking in Object Oriented Programming** | Goedu |
-| **C Programming Language** | IKHWAN Institute |
-| **Communication Skill** | 10 Minute School |
+<table>
+<tr>
+<td width="560" valign="middle">
+<b>📜 ISTQB</b>
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/%F0%9F%8F%AB_International_Software_Testing_Qualifications_Board-1F2737?style=flat-square" alt="International Software Testing Qualifications Board"></picture>
+</td>
+</tr>
+<tr>
+<td width="560" valign="middle">
+<b>📜 SQA Crash Course</b>
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/%F0%9F%8F%AB_Ostad-1F2737?style=flat-square" alt="Ostad"></picture>
+</td>
+</tr>
+<tr>
+<td width="560" valign="middle">
+<b>📜 SQA: Introduction &amp; Prospects</b>
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/%F0%9F%8F%AB_Ostad-1F2737?style=flat-square" alt="Ostad"></picture>
+</td>
+</tr>
+<tr>
+<td width="560" valign="middle">
+<b>📜 CSE Fundamental</b>
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/%F0%9F%8F%AB_Phitron-1F2737?style=flat-square" alt="Phitron"></picture>
+</td>
+</tr>
+<tr>
+<td width="560" valign="middle">
+<b>📜 Introduction to Data Science</b>
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/%F0%9F%8F%AB_Cognitive_Class-1F2737?style=flat-square" alt="Cognitive Class"></picture>
+</td>
+</tr>
+<tr>
+<td width="560" valign="middle">
+<b>📜 Python for Data Science</b>
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/%F0%9F%8F%AB_Cognitive_Class-1F2737?style=flat-square" alt="Cognitive Class"></picture>
+</td>
+</tr>
+<tr>
+<td width="560" valign="middle">
+<b>📜 Thinking in Object Oriented Programming</b>
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/%F0%9F%8F%AB_Goedu-1F2737?style=flat-square" alt="Goedu"></picture>
+</td>
+</tr>
+<tr>
+<td width="560" valign="middle">
+<b>📜 C Programming Language</b>
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/%F0%9F%8F%AB_IKHWAN_Institute-1F2737?style=flat-square" alt="IKHWAN Institute"></picture>
+</td>
+</tr>
+<tr>
+<td width="560" valign="middle">
+<b>📜 Communication Skill</b>
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/%F0%9F%8F%AB_10_Minute_School-1F2737?style=flat-square" alt="10 Minute School"></picture>
+</td>
+</tr>
+</table>
 
 ---
 
-## Languages
+<h2 align="center">Languages</h2>
 
-| Language | Level |
-|---|---|
-| **Bangla** | Native |
-| **English** | Professional working proficiency |
-| **Hindi** | Professional working proficiency |
+<table>
+<tr>
+<td width="560" valign="middle">
+<b>🗣️ Bangla</b>
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/Native-1F2737?style=flat-square" alt="Native"></picture>
+</td>
+</tr>
+<tr>
+<td width="560" valign="middle">
+<b>🗣️ English</b>
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/Professional_working_proficiency-1F2737?style=flat-square" alt="Professional working proficiency"></picture>
+</td>
+</tr>
+<tr>
+<td width="560" valign="middle">
+<b>🗣️ Hindi</b>
+</td>
+<td width="300" align="center" valign="middle">
+<picture><img src="https://img.shields.io/badge/Professional_working_proficiency-1F2737?style=flat-square" alt="Professional working proficiency"></picture>
+</td>
+</tr>
+</table>
 
 ---
 
-## Resume
+<h2 align="center">Resume</h2>
 
-**A closer look at my experience.**
-
-Explore my professional background, technical skills, education and selected project experience through my professional CV. I am also building a QA agent and growing my AI agent testing skills.
-
-- **Focus:** QA Automation & AI Agents
-- **Experience:** Web, App, API & ERP
-
-<p align="center">
-<a href="cv.pdf"><img src="https://img.shields.io/badge/View_Resume-3EA2F8?style=for-the-badge" alt="View Resume"></a>
-<a href="https://github.com/Sk-Sadi-Bandan/Sk-Sadi-Bandan/raw/main/cv.pdf"><img src="https://img.shields.io/badge/Download_CV-0D111B?style=for-the-badge" alt="Download CV"></a>
-</p>
+<table>
+<tr>
+<td width="560" valign="middle">
+<b>📄 A closer look at my experience.</b><br>
+Explore my professional background, technical skills, education and selected project experience through my professional CV. I am also building a QA agent and growing my AI agent testing skills.<br>
+<sub><b>Focus:</b> QA Automation &amp; AI Agents | <b>Experience:</b> Web, App, API &amp; ERP</sub>
+</td>
+<td width="300" align="center" valign="middle">
+<a href="cv.pdf"><img src="https://img.shields.io/badge/%F0%9F%91%81%EF%B8%8F_View_Resume-1F2737?style=for-the-badge" alt="View Resume"></a>
+<a href="https://github.com/Sk-Sadi-Bandan/Sk-Sadi-Bandan/raw/main/cv.pdf"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Download_CV-1F2737?style=for-the-badge" alt="Download CV"></a>
+</td>
+</tr>
+</table>
 
 ---
 
